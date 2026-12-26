@@ -86,6 +86,7 @@ h2 span{color:var(--sub)}
 .shelf ul{--g:max(20px,calc((100% - 1240px)/2));list-style:none;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);padding:22px var(--g) 26px;scrollbar-width:none}
 .shelf ul::-webkit-scrollbar{display:none}
 .shelf li{flex:none;width:min(64vw,295px);scroll-snap-align:start}
+@media(min-width:1060px){.shelf li{width:min(295px,calc((100vw - 120px)/4))}}
 .card{position:relative;display:block;overflow:clip;aspect-ratio:9/16;border-radius:28px;background:var(--night);color:#fff;text-decoration:none;box-shadow:0 1px 3px rgb(20 14 34/.18),0 22px 38px -20px rgb(20 14 34/.55);transition:transform .45s var(--spring),box-shadow .45s}
 .card:hover{transform:scale(1.025);box-shadow:0 1px 3px rgb(20 14 34/.18),0 34px 50px -22px rgb(20 14 34/.65)}.card:active{transform:scale(.97)}
 .card img,.card video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
