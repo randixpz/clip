@@ -58,8 +58,7 @@ header{padding-top:12px}
 .hero{position:relative;overflow:hidden;border-radius:30px;background:var(--night);color:#fff}
 .film{position:relative;overflow:hidden}
 .film::before{content:"";display:block;padding-top:52.6%}
-.film img,.film video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.film video{opacity:0;transition:opacity .4s}.film video.on{opacity:1}
+.film img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .film::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:linear-gradient(rgba(21,19,26,0) 38%,rgba(21,19,26,.9))}
 .lead{position:absolute;left:20px;right:16px;bottom:14px;display:flex;align-items:flex-end;justify-content:space-between}
 h1{font-size:44px;font-size:min(calc((100vw - 142px)/5.62),72px);line-height:1;padding-bottom:8px;text-shadow:0 2px 24px rgba(0,0,0,.5)}
@@ -67,7 +66,6 @@ h1{font-size:44px;font-size:min(calc((100vw - 142px)/5.62),72px);line-height:1;p
 .acts{display:flex;flex:none}
 .acts .pill{width:54px;height:54px;padding:0;border-radius:27px;background:#fff;color:var(--ink)}
 .acts .pill svg{width:20px;height:20px;margin:0 0 0 2px}.acts .pill span{display:none}
-#hold{display:none}
 .intro{padding:14px 4px 0;color:var(--sub);font-size:15px}
 
 /* search and categories: one bar on a computer; on a phone only the categories stay on screen */
@@ -97,8 +95,9 @@ h2 span{display:none;color:var(--sub)}
 .card{position:relative;display:block;overflow:hidden;border-radius:24px;background:var(--night);color:#fff;text-decoration:none;-webkit-transform:translateZ(0);transition:transform .35s var(--spring),box-shadow .35s;box-shadow:0 16px 30px -20px rgba(20,14,34,.6)}
 .card::before{content:"";display:block;padding-top:177.78%}
 .card:active{transform:scale(.97)}
-.card img,.card video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
-.card video{opacity:0;transition:opacity .3s}.card video.on{opacity:1}
+.card img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.card.this{box-shadow:0 0 0 4px var(--bg),0 0 0 8px #2f8dff}
+.tap{position:absolute;z-index:2;top:50%;left:50%;width:max-content;max-width:calc(100% - 12px);padding:11px 14px;border-radius:22px;background:#fff;color:var(--ink);font-weight:700;font-size:14px;line-height:1.3;text-align:center;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%)}
 .card::after{content:"";position:absolute;right:0;bottom:0;left:0;height:58%;background:linear-gradient(rgba(21,19,26,0),rgba(21,19,26,.9))}
 .card i{position:absolute;z-index:1;top:10px;right:10px;width:38px;height:38px;border-radius:19px}
 .card i svg{width:16px;height:16px;margin:11px 0 0 12px;fill:#fff}
@@ -138,8 +137,6 @@ h2 span{display:none;color:var(--sub)}
  .lead{position:static;display:block;flex:1;padding:24px 8px 24px 40px}
  h1{font-size:min(7.3vw,94px);padding:0}
  .lead p{display:block;max-width:25em;margin:38px 0 22px;color:rgba(255,255,255,.86);font-size:17px}
- #hold{display:block;width:48px;height:48px;border-radius:24px}
- #hold svg{width:20px;height:20px;margin:auto;fill:#fff}
  .acts .pill{width:auto;height:48px;margin-right:8px;padding:0 22px 0 19px;border-radius:24px}.acts .pill svg{width:16px;height:16px;margin:0 10px 0 0}.acts .pill span{display:inline}
  .intro{display:none}
  .bar{position:-webkit-sticky;position:sticky;top:0;z-index:3;display:flex;align-items:center;margin-top:12px;padding:0 var(--side);padding:0 max(var(--side),calc((100% - 1224px)/2));background:rgba(228,228,233,.88);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6)}
@@ -172,6 +169,9 @@ h2 span{display:none;color:var(--sub)}
 #shut{margin:0 auto 0 0}
 #big{position:absolute;top:0;right:0;bottom:0;left:0;margin:auto;width:92px;height:92px;border-radius:46px}
 #big svg{width:38px;height:38px;transform:translateX(3px);stroke:none;fill:#fff}
+#end{position:absolute;top:0;right:0;bottom:0;left:0;margin:auto;width:216px;height:108px}
+#end .pill{width:100%;margin-bottom:12px;background:#fff;color:var(--ink)}#end .pill.glass{background:rgba(52,49,60,.72);color:#fff}
+.done .frame::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:rgba(15,13,19,.55)}
 #say{position:absolute;left:0;right:0;top:calc(76px + env(safe-area-inset-top));margin:0 auto;width:fit-content;max-width:calc(100% - 32px);padding:11px 19px;border-radius:24px;font-weight:600;font-size:15px;line-height:1.4;text-align:center;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text}
 #say,.panel{background:rgba(32,30,38,.72)}
 #fix{padding:10px 0 4px}
@@ -194,7 +194,7 @@ h2 span{display:none;color:var(--sub)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* things that need the script stay hidden without it */
-html:not(.js) .find,html:not(.js) .sh,html:not(.js) .send,html:not(.js) #hold{display:none}
+html:not(.js) .find,html:not(.js) .sh,html:not(.js) .send{display:none}
 </style>
 </head>
 <body>
@@ -206,7 +206,7 @@ html:not(.js) .find,html:not(.js) .sh,html:not(.js) .send,html:not(.js) #hold{di
 <div class="hero">
 <div class="film"><img src="p/duo.jpg?v=3" width="1600" height="842" alt="Ken memakai topi Santa dan tamunya memakai bando rusa, tersenyum ke kamera"></div>
 <div class="lead"><h1 class="name">Klip <em>rizz</em> Ken</h1><p>25 klip pendek dari live stream, totalnya 10 menit. Klik satu untuk nonton, atau download videonya.</p>
-<div class="acts"><a class="pill" href="m/26.mp4" data-open="1" aria-label="Putar semua klip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg><span>Putar semua</span></a><button id="hold" class="glass" type="button" aria-label="Jeda gambar bergerak"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/><path class="b" d="M8 5v14l11-7Z"/></svg></button></div></div>
+<div class="acts"><a class="pill" href="m/26.mp4" data-open="1" aria-label="Mulai nonton dari klip terbaru"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg><span>Mulai nonton</span></a></div></div>
 </div>
 <p class="intro">25 klip dari live stream. Ketuk untuk nonton.</p>
 </header>
@@ -284,6 +284,7 @@ html:not(.js) .find,html:not(.js) .sh,html:not(.js) .send,html:not(.js) #hold{di
 <div class="top"><button id="shut" class="act round glass" type="button" aria-label="Tutup pemutar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 <button id="snd" class="act round glass" type="button" aria-label="Matikan suara"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z" fill="#fff"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="m16 9.5 5 5M21 9.5l-5 5" style="display:none"/></svg></button><button id="share" class="act glass" type="button">Bagikan</button><a id="get" class="act glass" href="hd/26_Diminta_Masangin_AC_Ken_Sampai_Jatuh.mp4" download>Download</a></div>
 <button id="big" class="glass" type="button" aria-label="Putar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></button>
+<div id="end" hidden><button class="pill" id="next" type="button">Klip berikutnya</button><button class="pill glass" id="replay" type="button">Putar lagi</button></div>
 <div id="say" class="glass" role="status" hidden><span></span><div id="fix" hidden><button class="pill" id="again" type="button">Coba lagi</button><a class="pill" id="raw" href="m/26.mp4" target="_blank" rel="noopener">Buka videonya</a></div></div>
 <div class="panel glass"><div class="cap"><p><span id="name"></span><small id="pos"></small></p><button id="up" type="button" aria-label="Klip sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button><button id="down" type="button" aria-label="Klip berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
 <div class="line"><input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Posisi video"><i><span id="fill"></span></i></div></div>
@@ -298,7 +299,7 @@ const D=document,$=s=>D.querySelector(s),all=(s,r)=>[].slice.call((r||D).querySe
 const root=D.documentElement,page=$('#page'),box=$('#player'),feed=$('#feed'),v=$('#v'),big=$('#big'),say=$('#say'),seek=$('#seek'),note=$('#note'),glow=$('#glow');
 // Without this script every cover is still a plain link that opens its video. Very old browsers stay on that.
 if(!('IntersectionObserver' in window)||!feed.append||!window.fetch)return;
-const ua=navigator.userAgent,net=navigator.connection||{},touch=matchMedia('(hover:none)').matches;
+const ua=navigator.userAgent,touch=matchMedia('(hover:none)').matches;
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const base=location.href.split(/[?#]/)[0].replace(/[^/]*$/,'');
 const clips=all('.card').map(a=>{const li=a.parentNode;return{a:a,id:a.dataset.id,name:a.querySelector('b').textContent,src:a.getAttribute('href'),hd:li.querySelector('.dl').getAttribute('href'),cover:a.querySelector('img').getAttribute('src')}});
@@ -323,17 +324,19 @@ const address=(id,push)=>{try{history[push?'pushState':'replaceState'](push?{cli
 
 function start(){const p=v.play();if(p&&p.catch)p.catch(e=>{if(e.name==='NotAllowedError')pause()})}
 function play(){
-  want=true;big.hidden=true;alive=performance.now();
+  want=true;big.hidden=true;over(false);alive=performance.now();
   if(v.error||!v.getAttribute('src')){tries=0;tell('');v.src=clips[cur].src+'?lagi='+Date.now()}
   clearTimeout(waitT);waitT=setTimeout(()=>{if(want&&v.readyState<3)tell('Memuat…')},500);
   start();
 }
 function pause(){want=false;clearTimeout(waitT);v.pause();big.hidden=false;if(busy())tell('')}
 const toggle=()=>want?pause():play();
+// A clip that has ended stays where it is. The next one starts only when the viewer asks for it.
+function over(on){$('#end').hidden=!on;$('#next').hidden=!clips[cur+1];box.classList.toggle('done',on);if(on){want=false;clearTimeout(waitT);big.hidden=true;if(busy())tell('')}}
 
 // One video element moves from slide to slide: phones keep its permission to play with sound.
 function load(i){
-  cur=i;tries=0;back=0;const c=clips[i];
+  cur=i;tries=0;back=0;const c=clips[i];over(false);
   slides[i].firstElementChild.append(v);
   v.style.opacity=0;v.src=c.blob||c.src;tell('');      // the cover shows until the clip really starts
   glow.src=c.cover;glow.hidden=false;
@@ -350,7 +353,7 @@ const step=d=>{if(clips[cur+d])to(cur+d,true)};
 
 function open(i,user){
   if(!opened){
-    opened=true;last=D.activeElement;rest_();
+    opened=true;last=D.activeElement;unpoint();
     if(user){address(clips[i].id,true);pushed=true}
     box.hidden=false;root.classList.add('playing');page.inert=true;page.setAttribute('aria-hidden','true');
     feed.focus({preventScroll:true});requestAnimationFrame(tick);
@@ -359,16 +362,25 @@ function open(i,user){
 }
 function shut(){
   if(!opened)return;
-  opened=want=false;clearTimeout(waitT);tell('');v.pause();v.removeAttribute('src');v.load();cur=-1;D.title=title;
+  over(false);opened=want=false;clearTimeout(waitT);tell('');v.pause();v.removeAttribute('src');v.load();cur=-1;D.title=title;
   box.hidden=true;root.classList.remove('playing');page.inert=false;page.removeAttribute('aria-hidden');
   if(last&&last.focus)last.focus({preventScroll:true});
-  pick();
 }
 function leave(){const p=pushed;pushed=false;shut();if(p)history.back();else address('')}
+// The page never opens a clip by itself. An address that names a clip (a shared link, or a reload while watching)
+// leads to the list, with that clip's cover in view and marked.
+function unpoint(){all('.this').forEach(x=>{x.classList.remove('this');x.querySelector('.tap').remove()})}
+function point(i){
+  unpoint();const a=clips[i].a,t=D.createElement('span');t.className='tap';t.textContent=(touch?'Ketuk':'Klik')+' untuk nonton';
+  a.classList.add('this');a.append(t);
+  const show=()=>a.scrollIntoView({block:'center'});show();
+  let moved=false;['touchstart','wheel','keydown'].forEach(e=>addEventListener(e,()=>{moved=true},{once:true,passive:true}));
+  if(D.readyState!=='complete')addEventListener('load',()=>setTimeout(()=>{if(!moved&&!opened)show()},60),{once:true});
+}
 function route(){
   const i=find(location.hash);
-  if(i<0){pushed=false;shut();return}
-  if(!opened||i!==cur){open(i,false);pause()}
+  if(opened){if(i===cur)return;pushed=false;shut()}
+  if(i>=0){address('');point(i)}
 }
 
 // The line is painted, never laid out; the slider's own value is set on demand.
@@ -403,20 +415,13 @@ function rescue(){
 }
 v.addEventListener('error',()=>{if(v.getAttribute('src'))rescue()});
 v.addEventListener('progress',()=>{alive=performance.now()});
-v.addEventListener('timeupdate',()=>{alive=performance.now();ahead()});
+v.addEventListener('timeupdate',()=>{alive=performance.now()});
 v.addEventListener('playing',()=>{
   v.style.opacity='';clearTimeout(waitT);if(busy())tell('');
   if(touch&&!hinted){hinted=true;let seen=0;try{seen=localStorage.geser;localStorage.geser=1}catch(e){}if(!seen)tell('Geser ke atas untuk klip berikutnya',2800)}
 });
 v.addEventListener('waiting',()=>{if(want&&v.currentTime>0&&!v.ended)tell('Memuat…')});
-v.addEventListener('ended',()=>{if(clips[cur+1])step(1);else pause()});
-// On a fast connection the next clip is fetched early, so that a swipe starts it at once.
-function ahead(){
-  const c=clips[cur+1];
-  if(!c||c.ahead||net.effectiveType!=='4g'||net.saveData||!v.duration||v.currentTime<v.duration*.35||!v.buffered.length||v.buffered.end(v.buffered.length-1)<v.duration-.6)return;
-  c.ahead=true;fetch(c.src,{priority:'low'}).then(r=>r.blob()).catch(()=>{});
-}
-
+v.addEventListener('ended',()=>over(true));
 D.addEventListener('click',e=>{
   const a=e.target.closest&&e.target.closest('.card,[data-open]');
   if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;
@@ -430,12 +435,12 @@ const seen=new IntersectionObserver(es=>es.forEach(e=>{
 slides.forEach(s=>seen.observe(s));
 
 feed.addEventListener('click',e=>{if(e.target.closest('.frame'))toggle()});
-big.onclick=play;$('#again').onclick=play;
+big.onclick=play;$('#again').onclick=play;$('#replay').onclick=play;$('#next').onclick=()=>step(1);
 $('#shut').onclick=leave;$('#up').onclick=()=>step(-1);$('#down').onclick=()=>step(1);
 const mute=()=>{v.muted=!v.muted;const b=$('#snd');b.setAttribute('aria-label',v.muted?'Nyalakan suara':'Matikan suara');b.querySelector('.on').style.display=v.muted?'none':'';b.querySelector('.off').style.display=v.muted?'':'none'};
 $('#snd').onclick=mute;
 seek.addEventListener('pointerdown',()=>{drag=true});
-seek.addEventListener('input',()=>{if(v.duration){v.currentTime=seek.value/1000*v.duration;bar(seek.value/1000)}});
+seek.addEventListener('input',()=>{if(!$('#end').hidden){over(false);big.hidden=false}if(v.duration){v.currentTime=seek.value/1000*v.duration;bar(seek.value/1000)}});
 seek.addEventListener('focus',sync);
 ['change','pointerup','pointercancel'].forEach(t=>seek.addEventListener(t,()=>{drag=false}));
 D.addEventListener('keydown',e=>{
@@ -502,35 +507,10 @@ function spy(){
   mark(id);
 }
 
-/* ---------- moving covers: silent three-second loops. Only the few nearest the middle of the screen run, and all of
-   them are taken away before the player opens, because phones can decode only a handful of videos at once */
-const slow=calm||net.saveData||/2g|3g/.test(net.effectiveType||'')||(touch&&navigator.deviceMemory&&navigator.deviceMemory<=2);
-const covers=clips.map(c=>({box:c.a,src:'l/'+c.a.dataset.n+'.mp4',v:null}));
-const film={box:$('.film'),src:innerWidth<860?'l/duo-s.mp4':'l/duo.mp4',v:null};
-const near=new Set(),MOST=slow?0:touch?2:5;
-let held=slow,hot=null,pickT=0;
-function run(x){
-  if(!x.v){const m=x.v=D.createElement('video');m.muted=m.defaultMuted=m.loop=true;m.setAttribute('playsinline','');m.setAttribute('muted','');m.tabIndex=-1;m.disablePictureInPicture=true;m.setAttribute('aria-hidden','true');m.addEventListener('playing',()=>m.classList.add('on'));m.src=x.src;x.box.querySelector('img').insertAdjacentElement('afterend',m)}
-  const p=x.v.play();if(p&&p.catch)p.catch(()=>{});
-}
-function stop(x){if(x.v){x.v.pause();x.v.removeAttribute('src');x.v.load();x.v.remove();x.v=null}}
-function rest_(){covers.forEach(stop);stop(film)}
-function pick(){
-  if(opened)return;
-  if(held)return rest_();
-  const mid=innerHeight/2,far=x=>{if(x===hot)return -1;const r=x.box.getBoundingClientRect();return Math.abs((r.top+r.bottom)/2-mid)};
-  const L=covers.filter(x=>near.has(x)&&x.box.offsetParent).map(x=>[far(x),x]).sort((a,b)=>a[0]-b[0]).slice(0,MOST).map(e=>e[1]);
-  covers.forEach(x=>{if(L.indexOf(x)<0)stop(x)});L.forEach(run);
-  near.has(film)?run(film):stop(film);
-}
-function soon(){clearTimeout(pickT);pickT=setTimeout(()=>{pick();spy()},180)}
-const watch=new IntersectionObserver(es=>{es.forEach(e=>{const x=e.target===film.box?film:covers.find(c=>c.box===e.target);e.intersectionRatio>=.49?near.add(x):near.delete(x)});soon()},{threshold:[0,.5]});
-covers.concat(film).forEach(x=>watch.observe(x.box));
+let spyT=0;
+function soon(){clearTimeout(spyT);spyT=setTimeout(spy,120)}
 addEventListener('scroll',soon,{passive:true});addEventListener('resize',soon);
-if(!touch)covers.forEach(x=>{x.box.addEventListener('mouseenter',()=>{hot=x;if(near.has(x))pick()});x.box.addEventListener('mouseleave',()=>{if(hot===x)hot=null})});
-const hold=$('#hold'),show=()=>{hold.setAttribute('aria-label',held?'Putar gambar bergerak':'Jeda gambar bergerak');hold.querySelector('.a').style.display=held?'none':'';hold.querySelector('.b').style.display=held?'':'none'};
-hold.onclick=()=>{held=!held;show();pick()};show();
-
+addEventListener('pageshow',e=>{if(e.persisted&&opened)pause()});
 addEventListener('popstate',route);addEventListener('hashchange',route);
 route();spy();
 })();
