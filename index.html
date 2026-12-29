@@ -3,363 +3,537 @@
 <head>
 <meta charset="utf-8">
 <title>Klip rizz Ken</title>
-<meta name="claude:search" content="Galeri 18 klip video pendek vertikal dari live stream Ken, isinya gombalan dan candaan. Penonton mengetuk sampul untuk memutar klip, lalu menggeser ke atas untuk klip berikutnya, seperti feed video pendek. Setiap klip punya tombol download. Tampilannya perak dengan kartu membulat, panel kaca buram, dan sampul berwarna yang bergerak. Nama lain: kumpulan klip, galeri video, video shorts.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps&amp;family=Pinyon+Script&amp;family=Plus+Jakarta+Sans:wght@400..800&amp;display=swap">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="25 klip pendek dari live stream Ken. Nonton langsung, bagikan ke teman, atau download videonya.">
+<link rel="canonical" href="https://randixpz.github.io/clip/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Klip rizz Ken">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Klip rizz Ken">
+<meta property="og:description" content="25 klip pendek dari live stream Ken. Nonton langsung, bagikan ke teman, atau download videonya.">
+<meta property="og:url" content="https://randixpz.github.io/clip/">
+<meta property="og:image" content="https://randixpz.github.io/clip/i/duo-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e4e4e9">
+<link rel="icon" href="i/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="i/icon-180.png">
+<link rel="manifest" href="i/app.webmanifest">
+<script>if('IntersectionObserver' in window&&window.fetch)document.documentElement.className='js'</script>
+<link rel="preload" href="f/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* Silver ground, rounded cards, frosted glass: the feel of a phone's own interface. Colour comes from the videos.
-   Elsie Swash Caps and Pinyon Script for the title, Plus Jakarta Sans for everything you read or press. */
-:root{color-scheme:light;--bg:#e4e4e9;--ink:#1d1d1f;--sub:#5b5b61;--blue:#0062c4;--night:#15131a;--spring:cubic-bezier(.2,.9,.25,1)}
+/* Silver ground, rounded covers, frosted glass: the feel of a phone's own interface. Colour comes from the videos.
+   Elsie Swash Caps and Pinyon Script for the name, Plus Jakarta Sans for everything you read or press. */
+@font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;font-display:swap;src:url(f/jakarta.woff2) format("woff2")}
+@font-face{font-family:"Elsie Swash Caps";font-display:swap;src:url(f/elsie.woff2) format("woff2")}
+@font-face{font-family:"Pinyon Script";font-display:swap;src:url(f/pinyon.woff2) format("woff2")}
+:root{color-scheme:light;--bg:#e4e4e9;--ink:#1d1d1f;--sub:#56565c;--blue:#0060c0;--night:#15131a;--side:16px;--spring:cubic-bezier(.2,.9,.25,1)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-html:has(dialog[open]){overflow:hidden}
-body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.47 "Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:-.012em;overflow-x:clip;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+html.playing,html.playing body{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.45 "Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:-.012em;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
 h1,h2,p,ul{margin:0;padding:0}
-a,button{color:inherit;font:inherit;letter-spacing:inherit;-webkit-tap-highlight-color:transparent}
-button{border:0;padding:0;cursor:pointer}
+ul{list-style:none}
+a,button,input{color:inherit;font:inherit;letter-spacing:inherit;-webkit-tap-highlight-color:transparent}
+button{border:0;padding:0;background:none;cursor:pointer}
+svg{display:block}
 :focus-visible{outline:3px solid #2f8dff;outline-offset:3px}
-.in{padding-inline:max(20px,calc((100% - 1240px)/2))}
+.in{max-width:1272px;margin-left:auto;margin-right:auto;padding-left:var(--side);padding-right:var(--side)}
 .name{font-family:"Elsie Swash Caps","Bodoni MT",Didot,serif;font-weight:400;letter-spacing:-.012em;white-space:nowrap}
 .name em{font:400 1.35em/.6 "Pinyon Script","Snell Roundhand",cursive}
-.glass{background:rgb(52 49 60/.42);-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);box-shadow:inset 0 0 0 1px rgb(255 255 255/.15),inset 0 1px 0 rgb(255 255 255/.4),0 10px 30px rgb(0 0 0/.25);color:#fff}
+.glass{background:rgba(52,49,60,.55);-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);box-shadow:inset 0 0 0 1px rgba(255,255,255,.15),inset 0 1px 0 rgba(255,255,255,.4);color:#fff}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:24px;background:var(--ink);color:#fff;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap;transition:transform .25s var(--spring),background .2s}
+.pill:hover{background:#000}.pill:active{transform:scale(.95)}
+.pill svg{width:16px;height:16px;margin-right:10px;fill:currentColor}
+.pill.pale{background:#fff;color:var(--ink)}.pill.pale:hover{background:#f6f9ff}
+
+/* opened from inside another app */
+#app{display:flex;flex-wrap:wrap;align-items:center;margin:10px auto 0;padding:14px 16px;border-radius:24px;background:#fff;font-size:15px;max-width:calc(1240px);width:calc(100% - 24px)}
+#app p{flex:1 1 220px;padding-right:12px}
+#app .pill{min-height:44px;font-size:15px;margin:6px 6px 6px 0}
+
+/* first thing you see: the two of them, the name, and one button */
+header{padding-top:12px}
+.hero{position:relative;overflow:hidden;border-radius:30px;background:var(--night);color:#fff}
+.film{position:relative;overflow:hidden}
+.film::before{content:"";display:block;padding-top:52.6%}
+.film img,.film video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.film video{opacity:0;transition:opacity .4s}.film video.on{opacity:1}
+.film::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:linear-gradient(rgba(21,19,26,0) 38%,rgba(21,19,26,.9))}
+.lead{position:absolute;left:20px;right:16px;bottom:14px;display:flex;align-items:flex-end;justify-content:space-between}
+h1{font-size:44px;font-size:min(calc((100vw - 142px)/5.62),72px);line-height:1;padding-bottom:8px;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.lead p{display:none}
+.acts{display:flex;flex:none}
+.acts .pill{width:54px;height:54px;padding:0;border-radius:27px;background:#fff;color:var(--ink)}
+.acts .pill svg{width:20px;height:20px;margin:0 0 0 2px}.acts .pill span{display:none}
+#hold{display:none}
+.intro{padding:14px 4px 0;color:var(--sub);font-size:15px}
+
+/* search and categories: one bar on a computer; on a phone only the categories stay on screen */
+.bar{display:contents}
+.find{position:relative;margin:12px var(--side) 0;scroll-margin-top:8px}
+.find input{display:block;width:100%;height:50px;padding:0 46px 0 48px;border:0;border-radius:25px;background:#fff;font-size:17px;-webkit-appearance:none;appearance:none}
+.find input::placeholder{color:#6b6b72;opacity:1}
+.find input::-webkit-search-cancel-button{display:none}
+.find svg{position:absolute;left:17px;top:14px;width:22px;height:22px;fill:none;stroke:#6b6b72;stroke-width:2.2;stroke-linecap:round;pointer-events:none}
+#wipe{position:absolute;right:3px;top:3px;width:44px;height:44px;border-radius:22px}
+#wipe svg{position:static;margin:auto;width:18px;height:18px}
+.chips{position:-webkit-sticky;position:sticky;top:0;z-index:3;margin-top:4px;background:rgba(228,228,233,.9);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6)}
+.chips ul{display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:8px var(--side)}
+.chips ul::-webkit-scrollbar{display:none}
+.chips li{flex:none;margin-right:8px}
+.chips a{display:flex;align-items:center;min-height:44px;padding:0 17px;border-radius:22px;background:#fff;font-weight:650;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+.chips small{margin-left:7px;font-size:14px;font-weight:500;color:var(--sub);font-variant-numeric:tabular-nums}
+.chips a[aria-current]{background:var(--ink);color:#fff}.chips a[aria-current] small{color:rgba(255,255,255,.72)}
+
+/* every clip in plain sight */
+main{padding-top:6px;padding-bottom:30px}
+.group{padding-top:14px;scroll-margin-top:56px}
+.group+.group{padding-top:34px}
+h2{font-weight:750;font-size:24px;line-height:1.18;letter-spacing:-.032em}
+h2 span{display:none;color:var(--sub)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-gap:24px 14px;gap:24px 14px;padding-top:14px}
+.card{position:relative;display:block;overflow:hidden;border-radius:24px;background:var(--night);color:#fff;text-decoration:none;-webkit-transform:translateZ(0);transition:transform .35s var(--spring),box-shadow .35s;box-shadow:0 16px 30px -20px rgba(20,14,34,.6)}
+.card::before{content:"";display:block;padding-top:177.78%}
+.card:active{transform:scale(.97)}
+.card img,.card video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.card video{opacity:0;transition:opacity .3s}.card video.on{opacity:1}
+.card::after{content:"";position:absolute;right:0;bottom:0;left:0;height:58%;background:linear-gradient(rgba(21,19,26,0),rgba(21,19,26,.9))}
+.card i{position:absolute;z-index:1;top:10px;right:10px;width:38px;height:38px;border-radius:19px}
+.card i svg{width:16px;height:16px;margin:11px 0 0 12px;fill:#fff}
+.text{position:absolute;z-index:1;right:14px;bottom:14px;left:14px}
+.text b{display:block;font-weight:700;font-size:17px;line-height:1.2;letter-spacing:-.025em}
+.text small{display:block;margin-top:6px;font-size:14px;line-height:1.3;color:rgba(255,255,255,.82);font-variant-numeric:tabular-nums}
+.row{display:flex;margin-top:10px}
+.dl{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:23px;background:#fff;color:var(--blue);font-weight:700;font-size:15px;text-decoration:none;transition:transform .25s var(--spring),background .2s}
+.sh{flex:none;width:46px;height:46px;margin-left:8px;border-radius:23px;background:#fff;color:var(--blue);transition:transform .25s var(--spring),background .2s}
+.sh svg{width:21px;height:21px;margin:auto;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dl:hover,.sh:hover{background:#f6f9ff}.dl:active,.sh:active{transform:scale(.94)}
+#none{padding:34px 4px 60px}
+#none p{margin-bottom:16px;font-size:18px;line-height:1.4}
+
+/* pass it on */
+.send{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;padding:24px 22px;border-radius:30px;background:#fff}
+.send p{margin:6px 0 16px;color:var(--sub)}
+.send b{color:var(--ink);font-weight:700}
+.send .pill{margin:0 8px 8px 0}
+.send .pill.pale{background:var(--bg)}
+.send figure{display:none;margin:0 0 0 30px;text-align:center;font-size:14px;color:var(--sub)}
+.send figure svg{width:148px;height:148px;margin:0 auto 8px;fill:var(--ink)}
+#note{position:fixed;z-index:30;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));margin:auto;width:fit-content;max-width:calc(100% - 32px);padding:13px 20px;border-radius:24px;background:rgba(29,29,31,.94);color:#fff;font-weight:600;font-size:15px;text-align:center;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text}
+#note:empty{display:none}
+
+@media(min-width:640px){
+ :root{--side:24px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-gap:28px 18px;gap:28px 18px}
+ h2{font-size:28px}h2 span{display:inline}
+ .text b{font-size:19px}
+}
+@media(min-width:860px){
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .hero{display:flex;align-items:center;border-radius:38px}
+ .film{flex:none;order:2;width:53%}
+ .film::after{background:linear-gradient(90deg,var(--night),rgba(21,19,26,0) 34%)}
+ .lead{position:static;display:block;flex:1;padding:24px 8px 24px 40px}
+ h1{font-size:min(7.3vw,94px);padding:0}
+ .lead p{display:block;max-width:25em;margin:38px 0 22px;color:rgba(255,255,255,.86);font-size:17px}
+ #hold{display:block;width:48px;height:48px;border-radius:24px}
+ #hold svg{width:20px;height:20px;margin:auto;fill:#fff}
+ .acts .pill{width:auto;height:48px;margin-right:8px;padding:0 22px 0 19px;border-radius:24px}.acts .pill svg{width:16px;height:16px;margin:0 10px 0 0}.acts .pill span{display:inline}
+ .intro{display:none}
+ .bar{position:-webkit-sticky;position:sticky;top:0;z-index:3;display:flex;align-items:center;margin-top:12px;padding:0 var(--side);padding:0 max(var(--side),calc((100% - 1224px)/2));background:rgba(228,228,233,.88);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6)}
+ .find{flex:0 1 270px;margin:10px 12px 10px 0}
+ .chips{position:static;flex:1;margin:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+ .chips ul{padding:8px 0}
+ .group{scroll-margin-top:72px}
+ .send{padding:30px 40px}.send figure{display:block}
+}
+@media(min-width:1130px){.grid{grid-template-columns:repeat(5,minmax(0,1fr))}h2{font-size:32px}}
+@media(hover:hover){.card:hover{transform:scale(1.025);box-shadow:0 30px 46px -22px rgba(20,14,34,.7)}}
+
+/* the player */
+#player{position:fixed;z-index:20;top:0;right:0;bottom:0;left:0;background:#0f0d13;color:#fff;overflow:hidden;animation:pop .32s var(--spring)}
+@keyframes pop{from{opacity:0;transform:scale(.9)}}
+#glow{position:absolute;top:-12%;left:-12%;width:124%;height:124%;object-fit:cover;filter:blur(64px) saturate(1.5) brightness(.6)}
+#feed{position:relative;height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;outline:0}
+#feed::-webkit-scrollbar{display:none}
+#feed section{position:relative;height:100%;display:flex;align-items:center;justify-content:center;scroll-snap-align:start;scroll-snap-stop:always}
+.frame{position:relative;width:100%;height:100%;overflow:hidden;cursor:pointer}
+.frame img,.frame video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain}
+@supports(aspect-ratio:9/16) and (height:min(1px,2px)){.frame{width:auto;aspect-ratio:9/16;height:min(100%,177.78vw);background:var(--night)}.frame img,.frame video{object-fit:cover}}
+.ui{position:absolute;top:0;right:0;bottom:0;left:0;margin:auto;pointer-events:none;padding:12px}
+.ui button,.ui input,.ui a,#say{pointer-events:auto}
+.ui svg{width:24px;height:24px;margin:auto;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.top{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;left:12px;display:flex}
+.act{flex:none;display:flex;align-items:center;justify-content:center;height:48px;margin-left:8px;padding:0 17px;border-radius:24px;font-weight:700;font-size:15px;color:#fff;text-decoration:none;transition:transform .2s var(--spring)}
+.act:active{transform:scale(.93)}
+.round{width:48px;padding:0}
+#shut{margin:0 auto 0 0}
+#big{position:absolute;top:0;right:0;bottom:0;left:0;margin:auto;width:92px;height:92px;border-radius:46px}
+#big svg{width:38px;height:38px;transform:translateX(3px);stroke:none;fill:#fff}
+#say{position:absolute;left:0;right:0;top:calc(76px + env(safe-area-inset-top));margin:0 auto;width:fit-content;max-width:calc(100% - 32px);padding:11px 19px;border-radius:24px;font-weight:600;font-size:15px;line-height:1.4;text-align:center;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text}
+#say,.panel{background:rgba(32,30,38,.72)}
+#fix{padding:10px 0 4px}
+#fix .pill{min-height:44px;margin:4px;font-size:15px;background:#fff;color:var(--ink)}
+.panel{position:absolute;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));left:10px;padding:8px 18px 0;border-radius:26px}
+.cap{display:flex;align-items:center;margin-right:-10px}
+.cap p{flex:1;padding-right:8px;font-weight:700;font-size:17px;line-height:1.2;letter-spacing:-.025em}
+.cap small{display:block;margin-top:2px;font-weight:500;font-size:14px;letter-spacing:-.01em;color:rgba(255,255,255,.8);font-variant-numeric:tabular-nums}
+.cap button{flex:none;width:46px;height:46px;border-radius:23px;transition:transform .2s var(--spring)}
+.cap button:hover{background:rgba(255,255,255,.16)}.cap button:active{transform:scale(.9)}.cap button:disabled{opacity:.38;cursor:default}
+.line{position:relative;height:32px}
+.line i{position:absolute;right:0;left:0;top:10px;height:7px;border-radius:4px;background:rgba(255,255,255,.28);overflow:hidden}
+#fill{display:block;height:100%;border-radius:4px;background:#fff;transform:translateX(-100%)}
+#seek{position:absolute;top:0;left:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+#seek:focus-visible~i{outline:3px solid #2f8dff;outline-offset:3px}
+@media(min-width:600px) and (min-height:480px){
+ .frame{height:min(calc(100% - 40px),177.78vw);border-radius:34px;box-shadow:0 40px 90px rgba(0,0,0,.5)}
+ .ui{width:calc((100vh - 40px)*.5625);height:calc(100% - 40px)}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* things that need the script stay hidden without it */
+html:not(.js) .find,html:not(.js) .sh,html:not(.js) .send,html:not(.js) #hold{display:none}
 </style>
 </head>
 <body>
+<div id="page">
 
-<nav id="bar" aria-label="Halaman">
-<style>
-nav{position:fixed;z-index:5;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;height:60px;padding-inline:max(20px,calc((100% - 1240px)/2));background:rgb(236 236 241/.72);-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);border-bottom:1px solid rgb(0 0 0/.09);transform:translateY(-101%);visibility:hidden;transition:transform .35s var(--spring),visibility .35s}
-nav.on{transform:none;visibility:visible}
-nav .name{font-size:25px}
-.pill{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 20px;border-radius:22px;background:var(--ink);color:#fff;font-weight:700;font-size:15px;text-decoration:none;transition:transform .25s var(--spring),background .2s}
-.pill:hover{background:#000}.pill:active{transform:scale(.95)}
-.pill svg{width:14px;height:14px}
-</style>
-<span class="name">Klip <em>rizz</em> Ken</span><a class="pill" href="#follback"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z" fill="currentColor"/></svg>Putar semua</a>
-</nav>
+<div id="app" hidden><p>Kamu membuka halaman ini dari dalam aplikasi lain. Supaya bisa download, buka di Chrome.</p><a class="pill" id="out" href="https://randixpz.github.io/clip/">Buka di Chrome</a><button class="pill pale" id="noapp" type="button">Tutup</button></div>
 
-<header>
-<style>
-header{padding:12px 12px 0}
-.hero{position:relative;overflow:clip;max-width:1400px;margin:auto;border-radius:clamp(30px,3.4vw,46px);background:var(--night);color:#fff;box-shadow:0 30px 60px -30px rgb(20 14 34/.6)}
-.film{position:relative;height:clamp(290px,54vw,720px)}
-.film img,.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
-.film video{opacity:0;transition:opacity .4s}.film video.on{opacity:1}
-.film::after{content:"";position:absolute;inset:0;background:linear-gradient(rgb(21 19 26/0) 42%,rgb(21 19 26/.62) 68%,rgb(21 19 26/.94))}
-.art{position:absolute;inset:auto 0 0;padding:0 clamp(24px,4.4vw,64px) clamp(24px,3.6vw,52px)}
-h1{font-size:clamp(92px,9.4vw,132px);line-height:1;text-shadow:0 2px 24px rgb(0 0 0/.4)}
-.say{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;margin-top:clamp(38px,4.4vw,58px)}
-.say p{flex:1 1 300px;max-width:29em;color:rgb(255 255 255/.86);text-wrap:pretty}
-.acts{display:flex;align-items:center;gap:12px}
-.play{display:inline-flex;align-items:center;gap:11px;min-height:54px;padding:0 28px 0 24px;border-radius:27px;background:#fff;color:var(--ink);font-weight:700;font-size:18px;text-decoration:none;transition:transform .25s var(--spring)}
-.play:hover{transform:scale(1.03)}.play:active{transform:scale(.96)}
-.play svg{width:17px;height:17px}
-#hold{display:grid;place-items:center;width:54px;height:54px;border-radius:27px}
-#hold svg{width:22px;height:22px;fill:#fff}
-@media(max-width:999px){.film{height:clamp(270px,74vw,520px)}.film img,.film video{object-position:25% 0}.film::after{background:linear-gradient(rgb(21 19 26/0) 58%,var(--night) 99%)}
-.art{position:relative;margin-top:-7vw;padding:0 clamp(20px,4.4vw,44px) clamp(24px,4vw,40px)}h1{font-size:min(calc((100vw - 66px)/5.62),132px)}.say{margin-top:clamp(26px,5.4vw,46px)}}
-</style>
+<header class="in">
 <div class="hero">
-<div class="film"><img src="p/duo.jpg?v=3" width="1600" height="842" alt="Ken memakai topi Santa dan tamunya memakai bando rusa, tersenyum ke kamera"><video id="duo" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true"></video></div>
-<div class="art">
-<h1 class="name">Klip <em>rizz</em> Ken</h1>
-<div class="say"><p>18 klip pendek dari live stream, totalnya sekitar 7 menit. Ketuk satu untuk nonton, atau download videonya.</p>
-<div class="acts"><a class="play" href="#follback"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z" fill="currentColor"/></svg>Putar semua</a><button id="hold" class="glass" type="button" aria-label="Jeda gambar bergerak"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/><path class="b" d="M8 5v14l11-7Z" hidden/></svg></button></div></div>
+<div class="film"><img src="p/duo.jpg?v=3" width="1600" height="842" alt="Ken memakai topi Santa dan tamunya memakai bando rusa, tersenyum ke kamera"></div>
+<div class="lead"><h1 class="name">Klip <em>rizz</em> Ken</h1><p>25 klip pendek dari live stream, totalnya 10 menit. Klik satu untuk nonton, atau download videonya.</p>
+<div class="acts"><a class="pill" href="m/26.mp4" data-open="1" aria-label="Putar semua klip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg><span>Putar semua</span></a><button id="hold" class="glass" type="button" aria-label="Jeda gambar bergerak"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/><path class="b" d="M8 5v14l11-7Z"/></svg></button></div></div>
 </div>
-</div>
+<p class="intro">25 klip dari live stream. Ketuk untuk nonton.</p>
 </header>
 
-<main>
-<style>
-main{padding-block:clamp(40px,5vw,72px) 56px}
-.shelf+.shelf{margin-top:clamp(34px,4.4vw,60px)}
-.head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
-h2{font-weight:700;font-size:clamp(26px,3.1vw,38px);line-height:1.14;letter-spacing:-.035em;text-wrap:balance}
-h2 span{color:var(--sub)}
-.pad{display:flex;flex:none;gap:10px}
-@media(hover:none){.pad{display:none}}
-.pad button{display:grid;place-items:center;width:44px;height:44px;border-radius:22px;background:#fff;transition:opacity .2s,transform .25s var(--spring)}
-.pad button:active{transform:scale(.92)}.pad button:disabled{opacity:.42;cursor:default}
-.pad svg{width:24px;height:24px;fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.shelf ul{--g:max(20px,calc((100% - 1240px)/2));list-style:none;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);padding:22px var(--g) 26px;scrollbar-width:none}
-.shelf ul::-webkit-scrollbar{display:none}
-.shelf li{flex:none;width:min(64vw,295px);scroll-snap-align:start}
-@media(min-width:1060px){.shelf li{width:min(295px,calc((100vw - 120px)/4))}}
-.card{position:relative;display:block;overflow:clip;aspect-ratio:9/16;border-radius:28px;background:var(--night);color:#fff;text-decoration:none;box-shadow:0 1px 3px rgb(20 14 34/.18),0 22px 38px -20px rgb(20 14 34/.55);transition:transform .45s var(--spring),box-shadow .45s}
-.card:hover{transform:scale(1.025);box-shadow:0 1px 3px rgb(20 14 34/.18),0 34px 50px -22px rgb(20 14 34/.65)}.card:active{transform:scale(.97)}
-.card img,.card video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.card video{opacity:0;transition:opacity .3s}.card video.on{opacity:1}
-.card::after{content:"";position:absolute;inset:auto 0 0;height:52%;background:linear-gradient(rgb(21 19 26/0),rgb(21 19 26/.86))}
-.card b{position:absolute;z-index:1;inset:auto 20px 20px;font-weight:700;font-size:22px;line-height:1.17;letter-spacing:-.03em;text-wrap:balance}
-.row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding-left:4px}
-.row small{font-size:14px;line-height:1.35;color:var(--sub);font-variant-numeric:tabular-nums}
-.dl{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;background:#fff;color:var(--blue);font-weight:700;font-size:15px;text-decoration:none;transition:transform .25s var(--spring),background .2s}
-.dl:hover{background:#f6f9ff}.dl:active{transform:scale(.94)}
-</style>
-<section class="shelf" aria-labelledby="terbaru-judul">
-<div class="head in"><h2 id="terbaru-judul">Terbaru. <span>Follback, baku hantam, dan rahasia cukur.</span></h2><div class="pad" hidden><button type="button" aria-label="Geser ke kiri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button><button type="button" aria-label="Geser ke kanan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button></div></div>
-<ul>
-<li><a class="card" href="#follback" data-v="21"><img src="p/21.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Ternyata punya cowok</b></a><div class="row"><small>0:19<br>24 MB</small><a class="dl" href="hd/21_Minta_Follback_Ternyata_Punya_Cowok.mp4" download aria-label="Download Ternyata punya cowok">Download</a></div></li>
-<li><a class="card" href="#cewek-gak-pernah-salah" data-v="22"><img src="p/22.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Cewek gak pernah salah</b></a><div class="row"><small>0:22<br>27 MB</small><a class="dl" href="hd/22_Cewek_Gak_Pernah_Salah.mp4" download aria-label="Download Cewek gak pernah salah">Download</a></div></li>
-<li><a class="card" href="#baku-hantam" data-v="23"><img src="p/23.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Lawannya 80 kilo</b></a><div class="row"><small>0:32<br>40 MB</small><a class="dl" href="hd/23_Ngajak_Baku_Hantam_Lawannya_80_Kilo.mp4" download aria-label="Download Lawannya 80 kilo">Download</a></div></li>
-<li><a class="card" href="#seratus-juta" data-v="20"><img src="p/20.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Duit belum 100 juta</b></a><div class="row"><small>0:20<br>27 MB</small><a class="dl" href="hd/20_Duit_Belum_100_Juta_Gak_Usah_Galau.mp4" download aria-label="Download Duit belum 100 juta">Download</a></div></li>
-<li><a class="card" href="#video-numpuk" data-v="24"><img src="p/24.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Editor gak laper</b></a><div class="row"><small>0:24<br>27 MB</small><a class="dl" href="hd/24_Video_Numpuk_Editor_Gak_Laper.mp4" download aria-label="Download Editor gak laper">Download</a></div></li>
-<li><a class="card" href="#cukur-di-jepang" data-v="25"><img src="p/25.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Rahasia cukur di Jepang</b></a><div class="row"><small>0:25<br>30 MB</small><a class="dl" href="hd/25_Rahasia_Cukur_Bagus_Di_Jepang.mp4" download aria-label="Download Rahasia cukur di Jepang">Download</a></div></li>
+<div class="bar">
+<form class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><input id="q" type="search" placeholder="Cari klip" aria-label="Cari klip" autocomplete="off" enterkeyhint="search"><button id="wipe" type="button" aria-label="Hapus pencarian" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form>
+<nav class="chips" aria-label="Kategori klip"><ul><li><a href="#terbaru">Terbaru<small>7</small></a></li><li><a href="#kocak">Obrolan kocak<small>6</small></a></li><li><a href="#gombalan">Gombalan<small>4</small></a></li><li><a href="#modus">Modus halus<small>4</small></a></li><li><a href="#jujur">Dijawab jujur<small>4</small></a></li></ul></nav>
+</div>
+
+<main class="in">
+<section class="group" id="terbaru" aria-labelledby="terbaru-judul">
+<h2 id="terbaru-judul">Terbaru. <span>Masangin AC, saksi nikah, dan minimal Cocos.</span></h2>
+<ul class="grid">
+<li data-q="tolong tamu jatuh kursi ngakak"><a class="card" href="m/26.mp4" data-id="masangin-ac" data-n="26"><img src="p/26.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Diminta masangin AC</b><small>0:20, 13 MB</small></span></a><div class="row"><a class="dl" href="hd/26_Diminta_Masangin_AC_Ken_Sampai_Jatuh.mp4?v=4" download="26_Diminta_Masangin_AC_Ken_Sampai_Jatuh.mp4" aria-label="Download Diminta masangin AC">Download</a><button class="sh" type="button" aria-label="Bagikan Diminta masangin AC"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="random jasa kerja nikahan sah"><a class="card" href="m/28.mp4" data-id="saksi-nikah" data-n="28"><img src="p/28.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Orderan jadi saksi nikah</b><small>0:26, 20 MB</small></span></a><div class="row"><a class="dl" href="hd/28_Orderan_Paling_Random_Jadi_Saksi_Nikah.mp4?v=4" download="28_Orderan_Paling_Random_Jadi_Saksi_Nikah.mp4" aria-label="Download Orderan jadi saksi nikah">Download</a><button class="sh" type="button" aria-label="Bagikan Orderan jadi saksi nikah"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="pelukan cuddle care jasa mas tolong"><a class="card" href="m/27.mp4" data-id="pengen-dipeluk" data-n="27"><img src="p/27.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Fase pengen dipeluk</b><small>0:26, 18 MB</small></span></a><div class="row"><a class="dl" href="hd/27_Ken_Pengen_Dipeluk_Ternyata_Ada_Jasanya.mp4?v=4" download="27_Ken_Pengen_Dipeluk_Ternyata_Ada_Jasanya.mp4" aria-label="Download Fase pengen dipeluk">Download</a><button class="sh" type="button" aria-label="Bagikan Fase pengen dipeluk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="jodoh mak comblang couple jadian bucin discord"><a class="card" href="m/30.mp4" data-id="viewer-kabur" data-n="30"><img src="p/30.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Viewernya malah kabur</b><small>0:22, 18 MB</small></span></a><div class="row"><a class="dl" href="hd/30_Jodohin_Viewer_Malah_Viewernya_Kabur.mp4?v=4" download="30_Jodohin_Viewer_Malah_Viewernya_Kabur.mp4" aria-label="Download Viewernya malah kabur">Download</a><button class="sh" type="button" aria-label="Bagikan Viewernya malah kabur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="cewek makan restoran kencan date"><a class="card" href="m/29.mp4" data-id="sukiya" data-n="29"><img src="p/29.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Sukiya? Minimal Cocos</b><small>0:17, 12 MB</small></span></a><div class="row"><a class="dl" href="hd/29_Cewek_Sekarang_Sukiya_Haram_Minimal_Cocos.mp4?v=4" download="29_Cewek_Sekarang_Sukiya_Haram_Minimal_Cocos.mp4" aria-label="Download Sukiya? Minimal Cocos">Download</a><button class="sh" type="button" aria-label="Bagikan Sukiya? Minimal Cocos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="cantik ganteng bau cancel aib"><a class="card" href="m/32.mp4" data-id="visualnya-good" data-n="32"><img src="p/32.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Visualnya good, tapi…</b><small>0:21, 15 MB</small></span></a><div class="row"><a class="dl" href="hd/32_Visualnya_Good_Tapi_Langsung_Cancel.mp4?v=4" download="32_Visualnya_Good_Tapi_Langsung_Cancel.mp4" aria-label="Download Visualnya good, tapi…">Download</a><button class="sh" type="button" aria-label="Bagikan Visualnya good, tapi…"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="alamat orang tokyo jepang apartemen"><a class="card" href="m/31.mp4" data-id="foto-apato" data-n="31"><img src="p/31.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Modal foto apato doang</b><small>0:25, 24 MB</small></span></a><div class="row"><a class="dl" href="hd/31_Nyari_Alamat_Di_Tokyo_Modal_Foto_Apato.mp4?v=4" download="31_Nyari_Alamat_Di_Tokyo_Modal_Foto_Apato.mp4" aria-label="Download Modal foto apato doang">Download</a><button class="sh" type="button" aria-label="Bagikan Modal foto apato doang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
 </ul>
 </section>
-<section class="shelf" aria-labelledby="gombalan-judul">
-<div class="head in"><h2 id="gombalan-judul">Gombalan. <span>Angel, kartu keluarga, sampai astronot.</span></h2><div class="pad" hidden><button type="button" aria-label="Geser ke kiri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button><button type="button" aria-label="Geser ke kanan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button></div></div>
-<ul>
-<li><a class="card" href="#angel" data-v="08"><img src="p/08.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Because you are my angel</b></a><div class="row"><small>0:22<br>25 MB</small><a class="dl" href="hd/08_Because_You_Are_My_Angel.mp4" download aria-label="Download Because you are my angel">Download</a></div></li>
-<li><a class="card" href="#kartu-keluarga" data-v="09"><img src="p/09.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Nomor dua di kartu keluarga</b></a><div class="row"><small>0:31<br>32 MB</small><a class="dl" href="hd/09_Nomor_Dua_Di_Kartu_Keluarga.mp4" download aria-label="Download Nomor dua di kartu keluarga">Download</a></div></li>
-<li><a class="card" href="#astronot" data-v="10"><img src="p/10.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Astronot mengelilingi hati aku</b></a><div class="row"><small>0:17<br>21 MB</small><a class="dl" href="hd/10_Astronot_Mengelilingi_Hati_Aku.mp4" download aria-label="Download Astronot mengelilingi hati aku">Download</a></div></li>
-<li><a class="card" href="#are-you-okay" data-v="15"><img src="p/15.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Are you okay? Chat me aja</b></a><div class="row"><small>0:17<br>19 MB</small><a class="dl" href="hd/15_Are_You_Okay_Chat_Me_Aja.mp4" download aria-label="Download Are you okay? Chat me aja">Download</a></div></li>
+<section class="group" id="kocak" aria-labelledby="kocak-judul">
+<h2 id="kocak-judul">Obrolan kocak. <span>Follback, baku hantam, dan rahasia cukur.</span></h2>
+<ul class="grid">
+<li data-q="follback instagram ig pacar"><a class="card" href="m/21.mp4" data-id="follback" data-n="21"><img src="p/21.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Ternyata punya cowok</b><small>0:19, 24 MB</small></span></a><div class="row"><a class="dl" href="hd/21_Minta_Follback_Ternyata_Punya_Cowok.mp4?v=4" download="21_Minta_Follback_Ternyata_Punya_Cowok.mp4" aria-label="Download Ternyata punya cowok">Download</a><button class="sh" type="button" aria-label="Bagikan Ternyata punya cowok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="catur debat"><a class="card" href="m/22.mp4" data-id="cewek-gak-pernah-salah" data-n="22"><img src="p/22.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Cewek gak pernah salah</b><small>0:22, 27 MB</small></span></a><div class="row"><a class="dl" href="hd/22_Cewek_Gak_Pernah_Salah.mp4?v=4" download="22_Cewek_Gak_Pernah_Salah.mp4" aria-label="Download Cewek gak pernah salah">Download</a><button class="sh" type="button" aria-label="Bagikan Cewek gak pernah salah"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="baku hantam berantem"><a class="card" href="m/23.mp4" data-id="baku-hantam" data-n="23"><img src="p/23.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Lawannya 80 kilo</b><small>0:32, 40 MB</small></span></a><div class="row"><a class="dl" href="hd/23_Ngajak_Baku_Hantam_Lawannya_80_Kilo.mp4?v=4" download="23_Ngajak_Baku_Hantam_Lawannya_80_Kilo.mp4" aria-label="Download Lawannya 80 kilo">Download</a><button class="sh" type="button" aria-label="Bagikan Lawannya 80 kilo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="galau uang tabungan"><a class="card" href="m/20.mp4" data-id="seratus-juta" data-n="20"><img src="p/20.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Duit belum 100 juta</b><small>0:20, 27 MB</small></span></a><div class="row"><a class="dl" href="hd/20_Duit_Belum_100_Juta_Gak_Usah_Galau.mp4?v=4" download="20_Duit_Belum_100_Juta_Gak_Usah_Galau.mp4" aria-label="Download Duit belum 100 juta">Download</a><button class="sh" type="button" aria-label="Bagikan Duit belum 100 juta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="video numpuk edit kerja"><a class="card" href="m/24.mp4" data-id="video-numpuk" data-n="24"><img src="p/24.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Editor gak laper</b><small>0:24, 27 MB</small></span></a><div class="row"><a class="dl" href="hd/24_Video_Numpuk_Editor_Gak_Laper.mp4?v=4" download="24_Video_Numpuk_Editor_Gak_Laper.mp4" aria-label="Download Editor gak laper">Download</a><button class="sh" type="button" aria-label="Bagikan Editor gak laper"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="potong rambut barber salon"><a class="card" href="m/25.mp4" data-id="cukur-di-jepang" data-n="25"><img src="p/25.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Rahasia cukur di Jepang</b><small>0:25, 30 MB</small></span></a><div class="row"><a class="dl" href="hd/25_Rahasia_Cukur_Bagus_Di_Jepang.mp4?v=4" download="25_Rahasia_Cukur_Bagus_Di_Jepang.mp4" aria-label="Download Rahasia cukur di Jepang">Download</a><button class="sh" type="button" aria-label="Bagikan Rahasia cukur di Jepang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
 </ul>
 </section>
-<section class="shelf" aria-labelledby="modus-judul">
-<div class="head in"><h2 id="modus-judul">Modus halus. <span>Bando rusa, buku, dan kado Daiso.</span></h2><div class="pad" hidden><button type="button" aria-label="Geser ke kiri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button><button type="button" aria-label="Geser ke kanan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button></div></div>
-<ul>
-<li><a class="card" href="#bando-rusa" data-v="13"><img src="p/13.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Izin benerin bando rusa</b></a><div class="row"><small>0:21<br>24 MB</small><a class="dl" href="hd/13_Izin_Benerin_Bando_Rusa.mp4" download aria-label="Download Izin benerin bando rusa">Download</a></div></li>
-<li><a class="card" href="#ke-mama" data-v="14"><img src="p/14.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Baru kenal, mau dikenalin ke mama</b></a><div class="row"><small>0:29<br>34 MB</small><a class="dl" href="hd/14_Baru_Kenal_Mau_Dikenalin_Ke_Mama.mp4" download aria-label="Download Baru kenal, mau dikenalin ke mama">Download</a></div></li>
-<li><a class="card" href="#baca-buku" data-v="17"><img src="p/17.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Mendadak suka baca buku</b></a><div class="row"><small>0:34<br>39 MB</small><a class="dl" href="hd/17_Mendadak_Suka_Baca_Buku.mp4" download aria-label="Download Mendadak suka baca buku">Download</a></div></li>
-<li><a class="card" href="#kado-daiso" data-v="18"><img src="p/18.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Kado spesial dari Daiso</b></a><div class="row"><small>0:23<br>26 MB</small><a class="dl" href="hd/18_Kado_Spesial_Dari_Daiso.mp4" download aria-label="Download Kado spesial dari Daiso">Download</a></div></li>
+<section class="group" id="gombalan" aria-labelledby="gombalan-judul">
+<h2 id="gombalan-judul">Gombalan. <span>Angel, kartu keluarga, sampai astronot.</span></h2>
+<ul class="grid">
+<li data-q="gombal rizz malaikat inggris"><a class="card" href="m/08.mp4" data-id="angel" data-n="08"><img src="p/08.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Because you are my angel</b><small>0:22, 25 MB</small></span></a><div class="row"><a class="dl" href="hd/08_Because_You_Are_My_Angel.mp4?v=4" download="08_Because_You_Are_My_Angel.mp4" aria-label="Download Because you are my angel">Download</a><button class="sh" type="button" aria-label="Bagikan Because you are my angel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="gombal rizz kk istri suami"><a class="card" href="m/09.mp4" data-id="kartu-keluarga" data-n="09"><img src="p/09.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Nomor dua di kartu keluarga</b><small>0:31, 32 MB</small></span></a><div class="row"><a class="dl" href="hd/09_Nomor_Dua_Di_Kartu_Keluarga.mp4?v=4" download="09_Nomor_Dua_Di_Kartu_Keluarga.mp4" aria-label="Download Nomor dua di kartu keluarga">Download</a><button class="sh" type="button" aria-label="Bagikan Nomor dua di kartu keluarga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="gombal rizz bulan bintang"><a class="card" href="m/10.mp4" data-id="astronot" data-n="10"><img src="p/10.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Astronot mengelilingi hati aku</b><small>0:17, 21 MB</small></span></a><div class="row"><a class="dl" href="hd/10_Astronot_Mengelilingi_Hati_Aku.mp4?v=4" download="10_Astronot_Mengelilingi_Hati_Aku.mp4" aria-label="Download Astronot mengelilingi hati aku">Download</a><button class="sh" type="button" aria-label="Bagikan Astronot mengelilingi hati aku"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="gombal rizz perhatian inggris"><a class="card" href="m/15.mp4" data-id="are-you-okay" data-n="15"><img src="p/15.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Are you okay? Chat me aja</b><small>0:17, 19 MB</small></span></a><div class="row"><a class="dl" href="hd/15_Are_You_Okay_Chat_Me_Aja.mp4?v=4" download="15_Are_You_Okay_Chat_Me_Aja.mp4" aria-label="Download Are you okay? Chat me aja">Download</a><button class="sh" type="button" aria-label="Bagikan Are you okay? Chat me aja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
 </ul>
 </section>
-<section class="shelf" aria-labelledby="jujur-judul">
-<div class="head in"><h2 id="jujur-judul">Dijawab jujur. <span>Buat yang ngajak date dan nanya cara PDKT.</span></h2><div class="pad" hidden><button type="button" aria-label="Geser ke kiri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button><button type="button" aria-label="Geser ke kanan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button></div></div>
-<ul>
-<li><a class="card" href="#dana-talang" data-v="12"><img src="p/12.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Lunasin dana talang dulu, baru ngajak date</b></a><div class="row"><small>0:38<br>39 MB</small><a class="dl" href="hd/12_Dana_Talang_Lunas_Dulu_Baru_Ngajak_Date.mp4" download aria-label="Download Lunasin dana talang dulu, baru ngajak date">Download</a></div></li>
-<li><a class="card" href="#prefektur-mana" data-v="11"><img src="p/11.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>DM “prefektur mana?”, langsung blok</b></a><div class="row"><small>0:30<br>29 MB</small><a class="dl" href="hd/11_DM_Prefektur_Mana_Langsung_Blok.mp4" download aria-label="Download DM “prefektur mana?”, langsung blok">Download</a></div></li>
-<li><a class="card" href="#living-together" data-v="16"><img src="p/16.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Ngajak living together, punya apa lu?</b></a><div class="row"><small>0:22<br>21 MB</small><a class="dl" href="hd/16_Ngajak_Living_Together_Punya_Apa_Lu.mp4" download aria-label="Download Ngajak living together, punya apa lu?">Download</a></div></li>
-<li><a class="card" href="#cara-pdkt" data-v="19"><img src="p/19.jpg?v=3" width="600" height="1067" alt="" loading="lazy"><b>Nanya cara PDKT, dijawab jujur</b></a><div class="row"><small>0:12<br>13 MB</small><a class="dl" href="hd/19_Nanya_Cara_PDKT_Dijawab_Jujur.mp4" download aria-label="Download Nanya cara PDKT, dijawab jujur">Download</a></div></li>
+<section class="group" id="modus" aria-labelledby="modus-judul">
+<h2 id="modus-judul">Modus halus. <span>Bando rusa, buku, dan kado Daiso.</span></h2>
+<ul class="grid">
+<li data-q="natal rizz modus"><a class="card" href="m/13.mp4" data-id="bando-rusa" data-n="13"><img src="p/13.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Izin benerin bando rusa</b><small>0:21, 24 MB</small></span></a><div class="row"><a class="dl" href="hd/13_Izin_Benerin_Bando_Rusa.mp4?v=4" download="13_Izin_Benerin_Bando_Rusa.mp4" aria-label="Download Izin benerin bando rusa">Download</a><button class="sh" type="button" aria-label="Bagikan Izin benerin bando rusa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="ibu orang tua rizz modus"><a class="card" href="m/14.mp4" data-id="ke-mama" data-n="14"><img src="p/14.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Baru kenal, mau dikenalin ke mama</b><small>0:29, 34 MB</small></span></a><div class="row"><a class="dl" href="hd/14_Baru_Kenal_Mau_Dikenalin_Ke_Mama.mp4?v=4" download="14_Baru_Kenal_Mau_Dikenalin_Ke_Mama.mp4" aria-label="Download Baru kenal, mau dikenalin ke mama">Download</a><button class="sh" type="button" aria-label="Bagikan Baru kenal, mau dikenalin ke mama"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="hobi rizz modus"><a class="card" href="m/17.mp4" data-id="baca-buku" data-n="17"><img src="p/17.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Mendadak suka baca buku</b><small>0:34, 39 MB</small></span></a><div class="row"><a class="dl" href="hd/17_Mendadak_Suka_Baca_Buku.mp4?v=4" download="17_Mendadak_Suka_Baca_Buku.mp4" aria-label="Download Mendadak suka baca buku">Download</a><button class="sh" type="button" aria-label="Bagikan Mendadak suka baca buku"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="hadiah natal murah rizz modus"><a class="card" href="m/18.mp4" data-id="kado-daiso" data-n="18"><img src="p/18.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Kado spesial dari Daiso</b><small>0:23, 26 MB</small></span></a><div class="row"><a class="dl" href="hd/18_Kado_Spesial_Dari_Daiso.mp4?v=4" download="18_Kado_Spesial_Dari_Daiso.mp4" aria-label="Download Kado spesial dari Daiso">Download</a><button class="sh" type="button" aria-label="Bagikan Kado spesial dari Daiso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
 </ul>
 </section>
+<section class="group" id="jujur" aria-labelledby="jujur-judul">
+<h2 id="jujur-judul">Dijawab jujur. <span>Buat yang ngajak date dan nanya cara PDKT.</span></h2>
+<ul class="grid">
+<li data-q="utang hutang duit kencan"><a class="card" href="m/12.mp4" data-id="dana-talang" data-n="12"><img src="p/12.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Lunasin dana talang dulu, baru ngajak date</b><small>0:38, 39 MB</small></span></a><div class="row"><a class="dl" href="hd/12_Dana_Talang_Lunas_Dulu_Baru_Ngajak_Date.mp4?v=4" download="12_Dana_Talang_Lunas_Dulu_Baru_Ngajak_Date.mp4" aria-label="Download Lunasin dana talang dulu, baru ngajak date">Download</a><button class="sh" type="button" aria-label="Bagikan Lunasin dana talang dulu, baru ngajak date"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="blokir chat jepang"><a class="card" href="m/11.mp4" data-id="prefektur-mana" data-n="11"><img src="p/11.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>DM “prefektur mana?”, langsung blok</b><small>0:30, 29 MB</small></span></a><div class="row"><a class="dl" href="hd/11_DM_Prefektur_Mana_Langsung_Blok.mp4?v=4" download="11_DM_Prefektur_Mana_Langsung_Blok.mp4" aria-label="Download DM “prefektur mana?”, langsung blok">Download</a><button class="sh" type="button" aria-label="Bagikan DM “prefektur mana?”, langsung blok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="tinggal bareng serumah kos"><a class="card" href="m/16.mp4" data-id="living-together" data-n="16"><img src="p/16.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Ngajak living together, punya apa lu?</b><small>0:22, 21 MB</small></span></a><div class="row"><a class="dl" href="hd/16_Ngajak_Living_Together_Punya_Apa_Lu.mp4?v=4" download="16_Ngajak_Living_Together_Punya_Apa_Lu.mp4" aria-label="Download Ngajak living together, punya apa lu?">Download</a><button class="sh" type="button" aria-label="Bagikan Ngajak living together, punya apa lu?"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+<li data-q="pendekatan tips deketin"><a class="card" href="m/19.mp4" data-id="cara-pdkt" data-n="19"><img src="p/19.jpg?v=4" width="600" height="1067" alt="" loading="lazy"><i class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></i><span class="text"><b>Nanya cara PDKT, dijawab jujur</b><small>0:12, 13 MB</small></span></a><div class="row"><a class="dl" href="hd/19_Nanya_Cara_PDKT_Dijawab_Jujur.mp4?v=4" download="19_Nanya_Cara_PDKT_Dijawab_Jujur.mp4" aria-label="Download Nanya cara PDKT, dijawab jujur">Download</a><button class="sh" type="button" aria-label="Bagikan Nanya cara PDKT, dijawab jujur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8 12 3.5 16.5 8M6 12.5H5a1 1 0 0 0-1 1V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-5.5a1 1 0 0 0-1-1h-1"/></svg></button></div></li>
+</ul>
+</section>
+<div id="none" hidden><p>Tidak ada klip tentang “<b></b>”. Coba kata lain, misalnya “nikah” atau “cowok”.</p><button class="pill" id="allback" type="button">Tampilkan semua klip</button></div>
+<p id="found" class="sr" role="status"></p>
 </main>
 
-<dialog id="player" aria-label="Pemutar klip">
-<style>
-dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0f0d13;color:#fff;overflow:hidden}
-dialog::backdrop{background:rgb(15 13 19/.6)}
-dialog[open]{animation:pop .42s var(--spring);transform-origin:var(--ox,50%) var(--oy,50%)}
-@keyframes pop{from{opacity:0;transform:scale(.72);border-radius:60px}}
-#glow{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;filter:blur(64px) saturate(1.5) brightness(.6)}
-#feed{position:relative;height:100%;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;outline:0}
-#feed::-webkit-scrollbar{display:none}
-#feed section{height:100%;display:grid;place-items:center;scroll-snap-align:start;scroll-snap-stop:always}
-.frame,.ui{aspect-ratio:9/16;height:min(100%,177.78vw)}
-.frame{position:relative;overflow:clip;background:var(--night);cursor:pointer}
-.frame img,.frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ui{position:absolute;inset:0;margin:auto;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between;padding:10px}
-@media(min-width:600px) and (min-height:480px){.frame,.ui{height:min(100% - 40px,177.78vw)}.frame{border-radius:36px;box-shadow:0 40px 90px rgb(0 0 0/.5)}.ui{padding:14px}}
-.ui button,.ui input,.ui a,#say:not(:empty){pointer-events:auto}
-.ui button,.ui a{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:23px;color:#fff;transition:transform .25s var(--spring),background .2s}
-.ui button:not(.glass),.ui a{background:none}
-.ui button:not(.glass):hover,.ui a:hover{background:rgb(255 255 255/.16)}.ui button:active,.ui a:active{transform:scale(.9)}.ui button:disabled{opacity:.38;cursor:default}
-.ui button svg,.ui a svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.top{display:flex;justify-content:space-between}
-.top div{display:flex;border-radius:23px}
-.ui #big{position:absolute;inset:0;margin:auto;width:88px;height:88px;border-radius:44px}
-.ui #big svg{width:36px;height:36px;margin-left:5px;stroke:none;fill:#fff}
-#say{position:absolute;left:0;right:0;top:70px;margin:0 auto;width:fit-content;max-width:calc(100% - 32px);padding:10px 18px;border-radius:22px;font-weight:600;font-size:15px;line-height:1.4;text-align:center;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
-#say:empty{display:none}
-.panel,#say{background:rgb(32 30 38/.62)!important}
-.panel{border-radius:28px;padding:8px 8px 2px 18px}
-.cap{display:flex;align-items:center}
-.cap p{flex:1;padding-right:6px;font-weight:700;font-size:17px;line-height:1.2;letter-spacing:-.025em}
-.cap small{display:block;margin-top:3px;font-weight:500;font-size:14px;letter-spacing:-.01em;color:rgb(255 255 255/.76)}
-.line{position:relative;height:34px;margin-right:10px;border-radius:8px}
-.line::before,#fill{content:"";position:absolute;left:0;right:0;top:13px;height:7px;border-radius:4px;background:rgb(255 255 255/.28)}
-#fill{background:#fff;clip-path:inset(0 calc(100% - var(--p,0%)) 0 0 round 4px)}
-#dot{display:none}
-#seek{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.line:has(:focus-visible){outline:3px solid #2f8dff;outline-offset:2px}
-</style>
-<img id="glow" src="" alt="" hidden>
+<footer class="in">
+<div class="send"><div><h2>Bagikan ke teman</h2><p>Alamat website ini: <b>randixpz.github.io/clip</b></p><button class="pill" id="web" type="button">Bagikan</button><button class="pill pale" id="copyweb" type="button">Salin link</button></div>
+<figure><svg viewBox="0 0 29 29" role="img" aria-label="Kode QR untuk membuka website ini di HP" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM9 0h1v1h-1zM12 0h1v1h-1zM14 0h1v1h-1zM16 0h1v1h-1zM18 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM12 1h1v1h-1zM14 1h1v1h-1zM16 1h2v1h-2zM19 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM10 2h1v1h-1zM13 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM14 3h4v1h-4zM19 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h2v1h-2zM12 4h3v1h-3zM17 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM14 5h2v1h-2zM18 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h2v1h-2zM12 7h1v1h-1zM16 7h1v1h-1zM19 7h2v1h-2zM1 8h1v1h-1zM3 8h4v1h-4zM8 8h3v1h-3zM15 8h3v1h-3zM19 8h1v1h-1zM21 8h2v1h-2zM24 8h2v1h-2zM27 8h1v1h-1zM4 9h1v1h-1zM7 9h3v1h-3zM11 9h1v1h-1zM13 9h2v1h-2zM16 9h1v1h-1zM18 9h3v1h-3zM23 9h5v1h-5zM0 10h1v1h-1zM2 10h1v1h-1zM5 10h3v1h-3zM10 10h4v1h-4zM15 10h3v1h-3zM21 10h2v1h-2zM24 10h2v1h-2zM0 11h1v1h-1zM4 11h2v1h-2zM8 11h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM14 11h2v1h-2zM17 11h4v1h-4zM24 11h2v1h-2zM28 11h1v1h-1zM1 12h3v1h-3zM5 12h2v1h-2zM10 12h5v1h-5zM16 12h1v1h-1zM20 12h3v1h-3zM25 12h1v1h-1zM27 12h1v1h-1zM0 13h1v1h-1zM8 13h1v1h-1zM11 13h1v1h-1zM13 13h6v1h-6zM22 13h1v1h-1zM24 13h1v1h-1zM26 13h1v1h-1zM28 13h1v1h-1zM0 14h1v1h-1zM3 14h8v1h-8zM14 14h1v1h-1zM16 14h1v1h-1zM19 14h1v1h-1zM21 14h3v1h-3zM25 14h1v1h-1zM28 14h1v1h-1zM4 15h2v1h-2zM10 15h3v1h-3zM14 15h2v1h-2zM18 15h3v1h-3zM24 15h3v1h-3zM2 16h8v1h-8zM11 16h2v1h-2zM15 16h1v1h-1zM20 16h2v1h-2zM25 16h1v1h-1zM28 16h1v1h-1zM0 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM16 17h1v1h-1zM18 17h3v1h-3zM24 17h1v1h-1zM26 17h1v1h-1zM0 18h3v1h-3zM4 18h1v1h-1zM6 18h1v1h-1zM9 18h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM15 18h1v1h-1zM17 18h3v1h-3zM23 18h2v1h-2zM26 18h1v1h-1zM28 18h1v1h-1zM0 19h2v1h-2zM3 19h3v1h-3zM7 19h1v1h-1zM9 19h2v1h-2zM12 19h5v1h-5zM19 19h4v1h-4zM26 19h1v1h-1zM0 20h2v1h-2zM4 20h3v1h-3zM8 20h1v1h-1zM10 20h3v1h-3zM14 20h1v1h-1zM17 20h1v1h-1zM20 20h5v1h-5zM26 20h3v1h-3zM8 21h4v1h-4zM13 21h3v1h-3zM17 21h1v1h-1zM19 21h2v1h-2zM24 21h3v1h-3zM0 22h7v1h-7zM9 22h3v1h-3zM13 22h1v1h-1zM15 22h1v1h-1zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h1v1h-1zM26 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM12 23h3v1h-3zM16 23h2v1h-2zM19 23h2v1h-2zM24 23h2v1h-2zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h7v1h-7zM19 24h6v1h-6zM27 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM17 25h1v1h-1zM23 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM10 26h1v1h-1zM12 26h5v1h-5zM18 26h1v1h-1zM20 26h2v1h-2zM23 26h3v1h-3zM27 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM10 27h1v1h-1zM13 27h1v1h-1zM16 27h1v1h-1zM18 27h1v1h-1zM21 27h1v1h-1zM24 27h3v1h-3zM28 27h1v1h-1zM0 28h7v1h-7zM12 28h1v1h-1zM15 28h2v1h-2zM19 28h6v1h-6z"/></svg><figcaption>Buka di HP lewat kamera</figcaption></figure></div>
+</footer>
+</div>
+
+<div id="player" role="dialog" aria-modal="true" aria-label="Pemutar klip" hidden>
+<img id="glow" src="data:," alt="" hidden>
 <div id="feed" tabindex="-1"></div>
 <div class="ui">
-  <div class="top">
-    <button id="shut" class="glass" type="button" aria-label="Tutup pemutar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    <div class="glass"><button id="up" type="button" aria-label="Klip sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
-    <button id="down" type="button" aria-label="Klip berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
-  </div>
-  <p id="say" class="glass" role="status"></p>
-  <button id="big" class="glass" type="button" aria-label="Putar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></button>
-  <section class="panel glass" aria-label="Kontrol klip">
-    <div class="cap">
-      <p><span id="name"></span><small id="pos"></small></p>
-      <button id="snd" type="button" aria-label="Matikan suara"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z" fill="#fff"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="m16 9.5 5 5M21 9.5l-5 5" hidden/></svg></button>
-      <a id="get" href="hd/" download aria-label="Download klip ini"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="save" d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg></a>
-      <button id="copy" type="button" aria-label="Salin link klip ini"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.24 4.24 0 0 0-6-6l-1 1M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.24 4.24 0 0 0 6 6l1-1"/></svg></button>
-    </div>
-    <p class="line"><span id="fill"></span><span id="dot"></span><input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Posisi video"></p>
-  </section>
+<div class="top"><button id="shut" class="act round glass" type="button" aria-label="Tutup pemutar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<button id="snd" class="act round glass" type="button" aria-label="Matikan suara"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5Z" fill="#fff"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="m16 9.5 5 5M21 9.5l-5 5" style="display:none"/></svg></button><button id="share" class="act glass" type="button">Bagikan</button><a id="get" class="act glass" href="hd/26_Diminta_Masangin_AC_Ken_Sampai_Jatuh.mp4" download>Download</a></div>
+<button id="big" class="glass" type="button" aria-label="Putar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1.2 1.2 0 0 0 1.8 1l12-7.4a1.2 1.2 0 0 0 0-2l-12-7.4a1.2 1.2 0 0 0-1.8 1Z"/></svg></button>
+<div id="say" class="glass" role="status" hidden><span></span><div id="fix" hidden><button class="pill" id="again" type="button">Coba lagi</button><a class="pill" id="raw" href="m/26.mp4" target="_blank" rel="noopener">Buka videonya</a></div></div>
+<div class="panel glass"><div class="cap"><p><span id="name"></span><small id="pos"></small></p><button id="up" type="button" aria-label="Klip sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button><button id="down" type="button" aria-label="Klip berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+<div class="line"><input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Posisi video"><i><span id="fill"></span></i></div></div>
 </div>
-<video id="v" playsinline preload="auto" disablepictureinpicture></video>
-</dialog>
-
+<video id="v" playsinline webkit-playsinline preload="auto" disablepictureinpicture></video>
+</div>
+<p id="note" role="status"></p>
 <script>
-{
-const LINK=location.href.split('#')[0]; // this page's own address, for the copy button
-const $=s=>document.querySelector(s);
-const box=$('#player'),feed=$('#feed'),v=$('#v'),big=$('#big'),say=$('#say'),seek=$('#seek');
-const calm=matchMedia('(prefers-reduced-motion:reduce)');
-const clips=[...document.querySelectorAll('.card')].map(a=>({id:a.hash.slice(1),n:a.dataset.v,name:a.querySelector('b').textContent,file:a.closest('li').querySelector('.dl').getAttribute('href')}));
-let cur=-1,want=false,drag=false,sayT=0,waitT=0;
+(function(){
+'use strict';
+const D=document,$=s=>D.querySelector(s),all=(s,r)=>[].slice.call((r||D).querySelectorAll(s));
+const root=D.documentElement,page=$('#page'),box=$('#player'),feed=$('#feed'),v=$('#v'),big=$('#big'),say=$('#say'),seek=$('#seek'),note=$('#note'),glow=$('#glow');
+// Without this script every cover is still a plain link that opens its video. Very old browsers stay on that.
+if(!('IntersectionObserver' in window)||!feed.append||!window.fetch)return;
+const ua=navigator.userAgent,net=navigator.connection||{},touch=matchMedia('(hover:none)').matches;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const base=location.href.split(/[?#]/)[0].replace(/[^/]*$/,'');
+const clips=all('.card').map(a=>{const li=a.parentNode;return{a:a,id:a.dataset.id,name:a.querySelector('b').textContent,src:a.getAttribute('href'),hd:li.querySelector('.dl').getAttribute('href'),cover:a.querySelector('img').getAttribute('src')}});
+const find=h=>clips.findIndex(c=>'#'+c.id===decodeURIComponent(h));
+const title=D.title;
 
-feed.innerHTML=clips.map(c=>`<section><div class="frame"><img src="p/${c.n}.jpg?v=3" alt="" loading="lazy"></div></section>`).join('');
-const slides=[...feed.children];
-if(!LINK)$('#copy').hidden=true;
-
-const tell=(t,ms)=>{clearTimeout(sayT);say.textContent=t;if(ms)sayT=setTimeout(()=>{say.textContent=''},ms)};
-const find=h=>clips.findIndex(c=>'#'+c.id===h);
-const src=c=>c.blob||`v/${c.n}.mp4`;
-
-function play(){
-  want=true;big.hidden=true;
-  if(v.error){tell('');v.src=src(clips[cur])}
-  clearTimeout(waitT);waitT=setTimeout(()=>{if(want&&v.readyState<3)tell('Memuat…')},400);
-  v.play().catch(e=>{if(e.name==='NotAllowedError')pause()});
+/* ---------- small messages */
+let noteT=0,sayT=0;
+const busy=()=>say.firstElementChild.textContent.indexOf('Memuat')===0;
+function toast(t){clearTimeout(noteT);note.textContent=t;noteT=setTimeout(()=>{note.textContent=''},t.length>60?6500:3200)}
+function tell(t,ms,fix){
+  clearTimeout(sayT);say.firstElementChild.textContent=t;say.hidden=!t;$('#fix').hidden=!fix;
+  if(ms)sayT=setTimeout(()=>tell(''),ms);
 }
-function pause(){want=false;clearTimeout(waitT);v.pause();big.hidden=false;if(say.textContent==='Memuat…')tell('')}
+const talk=t=>opened?tell(t,t.length>60?6500:3200):toast(t);
+
+/* ---------- the player */
+let cur=-1,opened=false,pushed=false,want=false,drag=false,waitT=0,tries=0,back=0,alive=0,last=null,hinted=false;
+feed.innerHTML=clips.map(c=>'<section><div class="frame"><img src="'+c.cover+'" alt="" loading="lazy"></div></section>').join('');
+const slides=[].slice.call(feed.children);
+const address=(id,push)=>{try{history[push?'pushState':'replaceState'](push?{clip:1}:history.state,'',id?'#'+id:location.pathname+location.search)}catch(e){}};
+
+function start(){const p=v.play();if(p&&p.catch)p.catch(e=>{if(e.name==='NotAllowedError')pause()})}
+function play(){
+  want=true;big.hidden=true;alive=performance.now();
+  if(v.error||!v.getAttribute('src')){tries=0;tell('');v.src=clips[cur].src+'?lagi='+Date.now()}
+  clearTimeout(waitT);waitT=setTimeout(()=>{if(want&&v.readyState<3)tell('Memuat…')},500);
+  start();
+}
+function pause(){want=false;clearTimeout(waitT);v.pause();big.hidden=false;if(busy())tell('')}
 const toggle=()=>want?pause():play();
 
 // One video element moves from slide to slide: phones keep its permission to play with sound.
 function load(i){
-  cur=i;const c=clips[i];
+  cur=i;tries=0;back=0;const c=clips[i];
   slides[i].firstElementChild.append(v);
-  v.style.opacity=0;v.src=src(c);tell('');      // the cover shows until the clip really starts
-  const g=$('#glow');g.src=`p/${c.n}.jpg?v=3`;g.hidden=false;
-  $('#get').href=c.file;$('#name').textContent=c.name;
-  $('#pos').textContent=`${i+1} dari ${clips.length}`;
+  v.style.opacity=0;v.src=c.blob||c.src;tell('');      // the cover shows until the clip really starts
+  glow.src=c.cover;glow.hidden=false;
+  $('#get').href=c.hd;$('#name').textContent=c.name;D.title=c.name+' | '+title;
+  $('#pos').textContent=(i+1)+' dari '+clips.length;
   $('#up').disabled=i===0;$('#down').disabled=i===clips.length-1;
   bar(0);
-  if(location.hash!=='#'+c.id)location.replace('#'+c.id);
 }
-const to=(i,soft)=>slides[i].scrollIntoView({behavior:soft&&!calm.matches?'smooth':'auto',block:'start'});
+function to(i,soft){
+  const y=slides[i].offsetTop;
+  if(!feed.scrollTo||calm||!soft){feed.style.scrollBehavior='auto';feed.scrollTop=y}else feed.scrollTo({top:y,behavior:'smooth'});
+}
 const step=d=>{if(clips[cur+d])to(cur+d,true)};
 
-function open(i){
-  if(!box.open){box.showModal();rest_();feed.focus({preventScroll:true});requestAnimationFrame(tick)}
-  if(i!==cur){to(i);load(i)}
+function open(i,user){
+  if(!opened){
+    opened=true;last=D.activeElement;rest_();
+    if(user){address(clips[i].id,true);pushed=true}
+    box.hidden=false;root.classList.add('playing');page.inert=true;page.setAttribute('aria-hidden','true');
+    feed.focus({preventScroll:true});requestAnimationFrame(tick);
+  }
+  if(i!==cur){to(i);load(i);address(clips[i].id)}
 }
+function shut(){
+  if(!opened)return;
+  opened=want=false;clearTimeout(waitT);tell('');v.pause();v.removeAttribute('src');v.load();cur=-1;D.title=title;
+  box.hidden=true;root.classList.remove('playing');page.inert=false;page.removeAttribute('aria-hidden');
+  if(last&&last.focus)last.focus({preventScroll:true});
+  pick();
+}
+function leave(){const p=pushed;pushed=false;shut();if(p)history.back();else address('')}
 function route(){
   const i=find(location.hash);
-  if(i<0){if(box.open)box.close();return}
-  if(i!==cur||!box.open){open(i);pause()}
+  if(i<0){pushed=false;shut();return}
+  if(!opened||i!==cur){open(i,false);pause()}
 }
 
 // The line is painted, never laid out; the slider's own value is set on demand.
-function bar(p){$('#fill').style.setProperty('--p',p*100+'%')}
-function sync(){if(v.duration){seek.value=v.currentTime/v.duration*1000;seek.setAttribute('aria-valuetext',`detik ${Math.round(v.currentTime)} dari ${Math.round(v.duration)}`)}}
+function bar(p){$('#fill').style.transform='translateX('+(p*100-100)+'%)'}
+function sync(){if(v.duration){seek.value=v.currentTime/v.duration*1000;seek.setAttribute('aria-valuetext','detik '+Math.round(v.currentTime)+' dari '+Math.round(v.duration))}}
 // Any style change while a finger is swiping makes the browser snap back to the old slide,
 // so the progress line rests until the feed has been still for a moment.
 let rest=0;
-for(const t of['touchstart','touchmove','scroll'])feed.addEventListener(t,()=>{rest=performance.now()+300},{passive:true});
-function tick(){
-  if(!drag&&v.duration&&performance.now()>rest)bar(v.currentTime/v.duration);
-  if(box.open)requestAnimationFrame(tick);
+['touchstart','touchmove','scroll'].forEach(t=>feed.addEventListener(t,()=>{rest=performance.now()+300},{passive:true}));
+function tick(now){
+  if(!opened)return;
+  if(!drag&&v.duration&&now>rest)bar(v.currentTime/v.duration);
+  if(want&&v.readyState<3&&now-alive>12000){alive=now;rescue()}
+  requestAnimationFrame(tick);
 }
 
-document.addEventListener('click',e=>{
-  const a=e.target.closest('a[href^="#"]');if(!a)return;
-  const i=find(a.hash);if(i<0)return;
-  e.preventDefault();
-  if(location.hash!==a.hash)location.hash=a.hash;
-  const q=a.getBoundingClientRect();box.style.setProperty('--ox',q.left+q.width/2+'px');box.style.setProperty('--oy',q.top+q.height/2+'px');
-  open(i);play();
+/* ---------- a clip that stumbles is fetched again by itself:
+   under a fresh address, then as one whole file, then the HD file; only then the viewer hears about it */
+function rescue(){
+  const c=clips[cur];if(!c||!opened)return;
+  back=v.currentTime||back;tries++;tell('Memuat ulang…');
+  const go=u=>{
+    if(clips[cur]!==c||!opened)return;
+    v.src=u;const at=back;
+    if(at>.5)v.addEventListener('loadedmetadata',()=>{v.currentTime=at},{once:true});
+    if(want)start();
+  };
+  if(tries===1)go(c.src+'?lagi='+Date.now());
+  else if(tries===2)fetch(c.src+'?utuh='+Date.now()).then(r=>{if(!r.ok)throw r.status;return r.arrayBuffer()}).then(b=>{c.blob=URL.createObjectURL(new Blob([b],{type:'video/mp4'}));go(c.blob)}).catch(()=>{if(clips[cur]===c)rescue()});
+  else if(tries===3){c.blob='';go(c.hd)}
+  else{pause();big.hidden=true;$('#raw').href=c.src;tell('Video ini belum bisa diputar. Cek internet kamu, lalu coba lagi.',0,true)}
+}
+v.addEventListener('error',()=>{if(v.getAttribute('src'))rescue()});
+v.addEventListener('progress',()=>{alive=performance.now()});
+v.addEventListener('timeupdate',()=>{alive=performance.now();ahead()});
+v.addEventListener('playing',()=>{
+  v.style.opacity='';clearTimeout(waitT);if(busy())tell('');
+  if(touch&&!hinted){hinted=true;let seen=0;try{seen=localStorage.geser;localStorage.geser=1}catch(e){}if(!seen)tell('Geser ke atas untuk klip berikutnya',2800)}
 });
-const seen=new IntersectionObserver(es=>{for(const e of es){
+v.addEventListener('waiting',()=>{if(want&&v.currentTime>0&&!v.ended)tell('Memuat…')});
+v.addEventListener('ended',()=>{if(clips[cur+1])step(1);else pause()});
+// On a fast connection the next clip is fetched early, so that a swipe starts it at once.
+function ahead(){
+  const c=clips[cur+1];
+  if(!c||c.ahead||net.effectiveType!=='4g'||net.saveData||!v.duration||v.currentTime<v.duration*.35||!v.buffered.length||v.buffered.end(v.buffered.length-1)<v.duration-.6)return;
+  c.ahead=true;fetch(c.src,{priority:'low'}).then(r=>r.blob()).catch(()=>{});
+}
+
+D.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('.card,[data-open]');
+  if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;
+  const i=a.dataset.open?0:clips.findIndex(c=>c.a===a);if(i<0)return;
+  e.preventDefault();open(i,true);play();
+});
+const seen=new IntersectionObserver(es=>es.forEach(e=>{
   const i=slides.indexOf(e.target);
-  if(e.intersectionRatio>=.59&&box.open&&i!==cur){load(i);play()}
-}},{root:feed,threshold:.6});
+  if(e.intersectionRatio>=.59&&opened&&i!==cur){load(i);address(clips[i].id);play()}
+}),{root:feed,threshold:.6});
 slides.forEach(s=>seen.observe(s));
 
 feed.addEventListener('click',e=>{if(e.target.closest('.frame'))toggle()});
-big.onclick=play;
-$('#shut').onclick=()=>box.close();
-$('#up').onclick=()=>step(-1);
-$('#down').onclick=()=>step(1);
-const mute=()=>{v.muted=!v.muted;const b=$('#snd');b.setAttribute('aria-label',v.muted?'Nyalakan suara':'Matikan suara');b.querySelector('.on').toggleAttribute('hidden',v.muted);b.querySelector('.off').toggleAttribute('hidden',!v.muted)};
+big.onclick=play;$('#again').onclick=play;
+$('#shut').onclick=leave;$('#up').onclick=()=>step(-1);$('#down').onclick=()=>step(1);
+const mute=()=>{v.muted=!v.muted;const b=$('#snd');b.setAttribute('aria-label',v.muted?'Nyalakan suara':'Matikan suara');b.querySelector('.on').style.display=v.muted?'none':'';b.querySelector('.off').style.display=v.muted?'':'none'};
 $('#snd').onclick=mute;
-$('#get').onclick=()=>tell('Download dimulai. Kalau tidak muncul, buka halaman ini di Chrome.',4500);
-$('#copy').onclick=async()=>{
-  const l=LINK+'#'+clips[cur].id;
-  try{await navigator.clipboard.writeText(l);tell('Link klip disalin',2200)}catch{tell(l,12000)}
-};
 seek.addEventListener('pointerdown',()=>{drag=true});
 seek.addEventListener('input',()=>{if(v.duration){v.currentTime=seek.value/1000*v.duration;bar(seek.value/1000)}});
 seek.addEventListener('focus',sync);
-for(const t of['change','pointerup','pointercancel'])seek.addEventListener(t,()=>{drag=false});
-
-v.addEventListener('playing',()=>{v.style.opacity='';clearTimeout(waitT);if(say.textContent==='Memuat…')tell('')});
-v.addEventListener('waiting',()=>{if(want&&v.currentTime>0)tell('Memuat…')});
-v.addEventListener('ended',()=>{if(clips[cur+1])step(1);else pause()});
-// A browser that refuses to stream gets the whole file instead.
-v.addEventListener('error',async()=>{
-  const c=clips[cur];if(!c||!v.getAttribute('src'))return;
-  const fail=()=>{if(clips[cur]===c){pause();tell('Klip ini gagal dimuat. Cek koneksi, lalu ketuk untuk coba lagi.')}};
-  if(c.blob){c.blob='';return fail()}
-  tell('Memuat…');
-  try{
-    const r=await fetch(`v/${c.n}.mp4`);if(!r.ok)throw 0;
-    c.blob=URL.createObjectURL(new Blob([await r.arrayBuffer()],{type:'video/mp4'}));
-    if(clips[cur]===c){v.src=c.blob;if(want)play()}
-  }catch{fail()}
-});
-
-box.addEventListener('keydown',e=>{
+['change','pointerup','pointercancel'].forEach(t=>seek.addEventListener(t,()=>{drag=false}));
+D.addEventListener('keydown',e=>{
+  if(!opened)return;
   const k=e.key,s=e.target===seek;
-  if(s&&k.startsWith('Arrow')&&v.duration){v.currentTime=Math.min(v.duration,Math.max(0,v.currentTime+(k==='ArrowRight'||k==='ArrowUp'?2:-2)));sync();return e.preventDefault()}
-  if(!s&&(k==='ArrowDown'||k==='ArrowRight'||k==='PageDown'))step(1);
+  if(k==='Escape')leave();
+  else if(s&&k.indexOf('Arrow')===0&&v.duration){v.currentTime=Math.min(v.duration,Math.max(0,v.currentTime+(k==='ArrowRight'||k==='ArrowUp'?2:-2)));sync()}
+  else if(!s&&(k==='ArrowDown'||k==='ArrowRight'||k==='PageDown'))step(1);
   else if(!s&&(k==='ArrowUp'||k==='ArrowLeft'||k==='PageUp'))step(-1);
-  else if(k===' '&&e.target.tagName!=='BUTTON')toggle();
+  else if(k===' '&&e.target.tagName!=='BUTTON'&&e.target.tagName!=='A')toggle();
   else if(k==='m'||k==='M')mute();
   else return;
   e.preventDefault();
 });
-box.addEventListener('close',()=>{
-  want=false;clearTimeout(waitT);tell('');v.pause();v.removeAttribute('src');v.load();cur=-1;
-  if(find(location.hash)>=0)location.replace('#semua');
-});
-// Moving covers: silent three-second loops that run only while they are on screen.
-const calmly=calm.matches||navigator.connection?.saveData,seenNow=new Set(),films=[];
-let held=calmly;
-function rest_(){films.forEach(x=>x.pause())}
-function wake(){if(!held&&!box.open)seenNow.forEach(x=>x.play().catch(()=>{}))}
-function film(x,src){
-  x.muted=x.defaultMuted=x.loop=x.playsInline=true;x.preload='none';x.src=src;x.tabIndex=-1;x.disablePictureInPicture=true;x.setAttribute('aria-hidden','true');
-  x.addEventListener('playing',()=>x.classList.add('on'));films.push(x);watch.observe(x.parentNode);
-}
-const watch=new IntersectionObserver(es=>es.forEach(e=>{
-  const x=e.target.querySelector('video');if(!x)return;
-  if(e.intersectionRatio>=.49){seenNow.add(x);if(!held&&!box.open)x.play().catch(()=>{})}else{seenNow.delete(x);x.pause()}
-}),{threshold:[0,.5]});
-film($('#duo'),innerWidth<700?'l/duo-s.mp4':'l/duo.mp4');
-document.querySelectorAll('.card').forEach(a=>{const x=document.createElement('video');a.querySelector('img').after(x);film(x,`l/${a.dataset.v}.mp4`)});
-const hold=$('#hold'),mark=()=>{hold.setAttribute('aria-label',held?'Putar gambar bergerak':'Jeda gambar bergerak');hold.querySelector('.a').toggleAttribute('hidden',held);hold.querySelector('.b').toggleAttribute('hidden',!held)};
-hold.onclick=()=>{held=!held;mark();held?rest_():wake()};mark();
-box.addEventListener('close',wake);
 
-// The bar slides in once the big title has left the screen.
-new IntersectionObserver(([e])=>$('#bar').classList.toggle('on',!e.isIntersecting)).observe($('.acts'));
-
-// Shelves: arrows only where a shelf is wider than the screen.
-document.querySelectorAll('.shelf').forEach(s=>{
-  const ul=s.querySelector('ul'),pad=s.querySelector('.pad'),[l,r]=pad.children;
-  const look=()=>{pad.hidden=ul.scrollWidth<=ul.clientWidth+4;l.disabled=ul.scrollLeft<8;r.disabled=ul.scrollLeft>ul.scrollWidth-ul.clientWidth-8};
-  const go=d=>ul.scrollBy({left:d*ul.clientWidth*.8,behavior:calm.matches?'auto':'smooth'});
-  l.onclick=()=>go(-1);r.onclick=()=>go(1);
-  ul.addEventListener('scroll',look,{passive:true});new ResizeObserver(look).observe(ul);
-  ul.addEventListener('keydown',e=>{
-    const d={ArrowRight:1,ArrowLeft:-1}[e.key],li=d&&e.target.closest('li'),n=li&&(d>0?li.nextElementSibling:li.previousElementSibling);
-    if(n){e.preventDefault();n.querySelector('.card').focus({preventScroll:true});n.scrollIntoView({behavior:calm.matches?'auto':'smooth',inline:'start',block:'nearest'})}
-  });
-});
-addEventListener('hashchange',route);
-route();
+/* ---------- share and download */
+function copy(link){
+  const done=()=>talk('Link disalin. Tinggal tempel di chat.');
+  const old=()=>{const t=D.createElement('textarea');t.value=link;t.style.cssText='position:fixed;top:0;opacity:0';(opened?box:D.body).append(t);t.select();let ok=false;try{ok=D.execCommand('copy')}catch(e){}t.remove();ok?done():talk(link)};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(link).then(done,old);else old();
 }
+function send(name,link){
+  if(touch&&navigator.share)navigator.share({title:name,text:name,url:link}).catch(e=>{if(e.name!=='AbortError')copy(link)});
+  else copy(link);
+}
+$('#share').onclick=()=>send(clips[cur].name,base+clips[cur].id);
+$('#web').onclick=()=>send(title,base);
+$('#copyweb').onclick=()=>copy(base);
+const ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),droid=/Android/.test(ua);
+const inside=/Instagram|FBAN|FBAV|FB_IAB|musical_ly|Bytedance|TikTok|trill|Line\/|Twitter|Snapchat|MicroMessenger|; wv\)/i.test(ua)||(/iPhone|iPad|iPod/.test(ua)&&!/Safari\//.test(ua));
+D.addEventListener('click',e=>{
+  const s=e.target.closest&&e.target.closest('.sh');
+  if(s){const c=clips.find(c=>c.a.parentNode===s.closest('li'));return send(c.name,base+c.id)}
+  if(e.target.closest&&e.target.closest('a[download]'))talk(inside?'Kalau download tidak jalan, buka halaman ini di '+(ios?'Safari':'Chrome')+' dulu.':ios?'Pilih Download. Videonya masuk ke aplikasi File, folder Download.':droid?'Download dimulai. Nanti videonya ada di Galeri atau folder Download.':'Download dimulai. Cek di folder Download.');
+});
+// Opened from inside TikTok, Instagram and the like: show the way to a real browser, where downloads work.
+if(inside){
+  const p=$('#app'),out=$('#out');p.hidden=false;
+  if(droid)out.href='intent://'+(location.host+location.pathname)+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(base)+';end';
+  else{out.hidden=true;p.querySelector('p').textContent='Kamu membuka halaman ini dari dalam aplikasi lain. Supaya bisa download, ketuk tombol titik tiga atau ikon kompas, lalu pilih buka di Safari.'}
+  $('#noapp').onclick=()=>{p.hidden=true};
+}
+
+/* ---------- search and categories */
+const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const q=$('#q'),chips=all('.chips a'),groups=all('.group').map(g=>({el:g,items:all('li',g).map(li=>({el:li,t:' '+plain(li.querySelector('b').textContent+' '+li.dataset.q+' '+g.querySelector('h2').firstChild.textContent)}))}));
+function look(){
+  const w=plain(q.value).split(' ').filter(Boolean);let n=0;
+  groups.forEach(g=>{let k=0;g.items.forEach(x=>{const hit=w.every(s=>x.t.indexOf(s)>=0);x.el.hidden=!hit;if(hit)k++});g.el.hidden=!k;n+=k});
+  $('#none').hidden=n>0;$('#none b').textContent=q.value.trim();$('#wipe').hidden=!q.value;
+  $('#found').textContent=w.length?(n?n+' klip cocok':'Tidak ada klip yang cocok'):'';
+  soon();
+}
+const clear=()=>{q.value='';look()};
+q.addEventListener('input',look);
+$('.find').addEventListener('submit',e=>{e.preventDefault();q.blur()});
+$('#wipe').onclick=()=>{clear();q.focus()};$('#allback').onclick=clear;
+chips.forEach(a=>{a.onclick=e=>{e.preventDefault();if(q.value)clear();$(a.getAttribute('href')).scrollIntoView({behavior:calm?'auto':'smooth',block:'start'})}});
+function mark(id){chips.forEach(a=>{const on=a.getAttribute('href')==='#'+id;if(on===a.hasAttribute('aria-current'))return;if(on){a.setAttribute('aria-current','true');const u=a.closest('ul');u.scrollTo?u.scrollTo({left:a.parentNode.offsetLeft-u.offsetLeft-60,behavior:calm?'auto':'smooth'}):0}else a.removeAttribute('aria-current')})}
+function spy(){
+  let id=groups[0].el.id;
+  groups.forEach(g=>{if(!g.el.hidden&&g.el.getBoundingClientRect().top<innerHeight*.42)id=g.el.id});
+  if(innerHeight+pageYOffset>root.scrollHeight-8){const s=groups.filter(g=>!g.el.hidden);if(s.length)id=s[s.length-1].el.id}
+  mark(id);
+}
+
+/* ---------- moving covers: silent three-second loops. Only the few nearest the middle of the screen run, and all of
+   them are taken away before the player opens, because phones can decode only a handful of videos at once */
+const slow=calm||net.saveData||/2g|3g/.test(net.effectiveType||'')||(touch&&navigator.deviceMemory&&navigator.deviceMemory<=2);
+const covers=clips.map(c=>({box:c.a,src:'l/'+c.a.dataset.n+'.mp4',v:null}));
+const film={box:$('.film'),src:innerWidth<860?'l/duo-s.mp4':'l/duo.mp4',v:null};
+const near=new Set(),MOST=slow?0:touch?2:5;
+let held=slow,hot=null,pickT=0;
+function run(x){
+  if(!x.v){const m=x.v=D.createElement('video');m.muted=m.defaultMuted=m.loop=true;m.setAttribute('playsinline','');m.setAttribute('muted','');m.tabIndex=-1;m.disablePictureInPicture=true;m.setAttribute('aria-hidden','true');m.addEventListener('playing',()=>m.classList.add('on'));m.src=x.src;x.box.querySelector('img').insertAdjacentElement('afterend',m)}
+  const p=x.v.play();if(p&&p.catch)p.catch(()=>{});
+}
+function stop(x){if(x.v){x.v.pause();x.v.removeAttribute('src');x.v.load();x.v.remove();x.v=null}}
+function rest_(){covers.forEach(stop);stop(film)}
+function pick(){
+  if(opened)return;
+  if(held)return rest_();
+  const mid=innerHeight/2,far=x=>{if(x===hot)return -1;const r=x.box.getBoundingClientRect();return Math.abs((r.top+r.bottom)/2-mid)};
+  const L=covers.filter(x=>near.has(x)&&x.box.offsetParent).map(x=>[far(x),x]).sort((a,b)=>a[0]-b[0]).slice(0,MOST).map(e=>e[1]);
+  covers.forEach(x=>{if(L.indexOf(x)<0)stop(x)});L.forEach(run);
+  near.has(film)?run(film):stop(film);
+}
+function soon(){clearTimeout(pickT);pickT=setTimeout(()=>{pick();spy()},180)}
+const watch=new IntersectionObserver(es=>{es.forEach(e=>{const x=e.target===film.box?film:covers.find(c=>c.box===e.target);e.intersectionRatio>=.49?near.add(x):near.delete(x)});soon()},{threshold:[0,.5]});
+covers.concat(film).forEach(x=>watch.observe(x.box));
+addEventListener('scroll',soon,{passive:true});addEventListener('resize',soon);
+if(!touch)covers.forEach(x=>{x.box.addEventListener('mouseenter',()=>{hot=x;if(near.has(x))pick()});x.box.addEventListener('mouseleave',()=>{if(hot===x)hot=null})});
+const hold=$('#hold'),show=()=>{hold.setAttribute('aria-label',held?'Putar gambar bergerak':'Jeda gambar bergerak');hold.querySelector('.a').style.display=held?'none':'';hold.querySelector('.b').style.display=held?'':'none'};
+hold.onclick=()=>{held=!held;show();pick()};show();
+
+addEventListener('popstate',route);addEventListener('hashchange',route);
+route();spy();
+})();
 </script>
 </body>
 </html>
